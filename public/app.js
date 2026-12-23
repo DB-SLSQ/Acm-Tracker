@@ -7009,7 +7009,7 @@ function bindDataTools() {
       link.download = `acm-trainer-data-${dateKey(new Date())}.json`;
       link.click();
       URL.revokeObjectURL(url);
-      say('已导出：设置、勾选进度、屏蔽表、虚拟赛记录、做题手感都在里面。');
+      say('已导出：设置（不含 API Key）、勾选进度、屏蔽表、虚拟赛记录、做题手感。');
     } catch (error) {
       say(`导出失败：${error.message}`, true);
     }
