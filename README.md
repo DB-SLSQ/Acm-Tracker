@@ -119,6 +119,7 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 - 生成前会先去抓题面。AtCoder、洛谷能抓到，就给模型看原题；抓不到就让模型凭题号自己认——
   Codeforces 前面挂着 Cloudflare，服务器直连大多抓不到，这类题解会标明「没取到题面」，可信度低一些。
 - API Key 只存在你自己的本地数据库里，除了你填的那家接口，不会发给任何人。
+- 导出训练数据时不会包含 API Key；换电脑导入后需要重新填写。数据库完整备份仍包含本机数据，请妥善保管。
 
 ### 活动记录
 
