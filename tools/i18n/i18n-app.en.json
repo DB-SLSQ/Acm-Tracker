@@ -1,0 +1,1742 @@
+{
+  "exact": {
+    "稳铜": "Lock in bronze",
+    "冲银": "Push for silver",
+    "冲金": "Push for gold",
+    "暗色": "Dark",
+    "亮色": "Light",
+    "灰色": "Gray",
+    "护眼": "Eye comfort",
+    "绿": "Green",
+    "蓝": "Blue",
+    "粉": "Pink",
+    "橙": "Orange",
+    "紫": "Purple",
+    "模拟与实现": "Simulation & implementation",
+    "暴力枚举": "Brute force",
+    "排序": "Sortings",
+    "表达式解析": "Expression parsing",
+    "调度": "Scheduling",
+    "数据结构": "Data structures",
+    "并查集": "DSU",
+    "哈希": "Hashing",
+    "分治": "Divide and conquer",
+    "图论": "Graphs",
+    "图匹配": "Graph matchings",
+    "树": "Trees",
+    "DFS 与遍历": "DFS and similar",
+    "最短路": "Shortest paths",
+    "网络流": "Flows",
+    "动态规划": "Dynamic programming",
+    "折半搜索": "Meet-in-the-middle",
+    "数学": "Math",
+    "数论": "Number theory",
+    "组合数学": "Combinatorics",
+    "计算几何": "Geometry",
+    "概率与期望": "Probability & expectation",
+    "矩阵运算": "Matrix operations",
+    "中国剩余定理": "Chinese remainder theorem",
+    "快速傅里叶变换": "Fast Fourier Transform",
+    "博弈论": "Games",
+    "三分查找": "Ternary search",
+    "字符串": "Strings",
+    "后缀结构": "String suffix structures",
+    "二分查找": "Binary search",
+    "构造": "Construction",
+    "交互题": "Interactive problems",
+    "通信题": "Communication problems",
+    "贪心": "Greedy",
+    "双指针": "Two pointers",
+    "位运算": "Bit manipulation",
+    "根号分治": "Square-root decomposition",
+    "正在进行": "In progress",
+    "已结束": "Ended",
+    "关掉": "Dismiss",
+    "当前 rating": "Current rating",
+    "未定级": "Unrated",
+    "历史最高": "All-time high",
+    "通过题目": "Problems solved",
+    "做了没过的题": "Attempted but unsolved",
+    "值得回头重做": "Worth revisiting",
+    "还没有 rated 比赛记录，先打几场再来。": "No rated contest history yet. Play a few contests first.",
+    "先填一个 Codeforces 用户名吧。": "Enter a Codeforces username first.",
+    "加载中…": "Loading…",
+    "正在从 Codeforces 抓取数据": "Fetching data from Codeforces",
+    "正在抓取，第一次会比较慢（要下载全站题库）。": "Fetching now. The first run takes longer because the entire problem archive must be downloaded.",
+    "数据抓好了，接着设定目标 rating 就行。": "Data is ready. Next, set your target rating.",
+    "抓取失败": "Fetch failed",
+    "重新加载": "Reload",
+    "目标 rating 请填 800 到 4000 之间的数字。": "Enter a target rating between 800 and 4000.",
+    "生成中…": "Generating…",
+    "正在生成训练计划": "Generating your training plan",
+    "计划已生成": "Plan generated",
+    "重试": "Retry",
+    "重新生成计划": "Regenerate plan",
+    "巩固当前水平": "Strengthen your current level",
+    "未接触": "Not started",
+    "偏弱": "Weak",
+    "略有欠缺": "Needs work",
+    "已达标": "On target",
+    "还没接触过": "No experience yet",
+    "一道都没做过": "No problems solved yet",
+    "进度保存失败，本地勾选仍在": "Failed to save progress; local checks are kept",
+    "正在挑题…": "Picking a problem…",
+    "今天补一个方向": "Add an extra direction for today",
+    "还没有屏蔽任何题目。在训练计划里点题目右侧的 ✕ 就能永久屏蔽。": "No blocked problems yet. Click the ✕ to the right of a problem in your training plan to block it permanently.",
+    "（记录时没存下题目名）": "(Problem name was not saved)",
+    "还没有账号": "No accounts yet",
+    "这是当前账号自己，换成别人的 ID 吧。": "That's the current account itself. Enter someone else's ID.",
+    "对比失败": "Comparison failed",
+    "我先": "I solved it first",
+    "对方先": "They solved it first",
+    "两个人还没有共同做过的题。": "The two users have not solved any problems in common yet.",
+    "最近这段时间没有 rated 比赛记录。": "No rated contests in this recent period.",
+    "没有记录": "No record",
+    "已从补题队列移出": "Removed from the review queue",
+    "已排进今天": "Scheduled for today",
+    "操作失败": "Operation failed",
+    "洛谷": "Luogu",
+    "牛客": "Nowcoder",
+    "力扣": "LeetCode",
+    "自定义": "Custom",
+    "待补": "To review",
+    "已补": "Reviewed",
+    "全部": "All",
+    "待补清单是空的。点「添加题目」可以贴链接或写题名；点「收进没做完的」会把训练日程里过期没打勾的题收进来。": "Your make-up list is empty. Click “Add problem” to paste a link or enter a problem name; click “Collect unfinished” to bring in unchecked problems whose scheduled day has passed.",
+    "这里还没有内容，切到「待补」看看。": "Nothing here yet. Switch to “To review” to take a look.",
+    "没有内容。点「添加题目」加一道试试。": "Nothing here. Click “Add problem” to add one.",
+    "日程收进": "Added from schedule",
+    "已通过": "Solved",
+    "你在提交记录里已经通过这道题了": "You have already solved this problem in your submissions",
+    "正在添加…": "Adding…",
+    "正在收题…": "Collecting…",
+    "没有新收进来的：日程里过了日子还没打勾的题都在清单里了。": "Nothing new to collect: all unchecked problems whose scheduled days have passed are already in the list.",
+    "改好了。": "Updated.",
+    "删掉了。这道是自动收进来的，删了之后不会再收回来。": "Deleted. This problem was collected automatically, so it will not be collected again.",
+    "删掉了。": "Deleted.",
+    "（题库里没有这道题）": "(This problem is not in the problem bank)",
+    "新建队伍": "New team",
+    "给队伍起个名字，比如「ACM 集训队」或你们学校的队名。": "Give the team a name, such as “ACM Training Team” or your school's team name.",
+    "我的队伍": "My teams",
+    "队伍名字": "Team name",
+    "创建": "Create",
+    "改队名": "Rename team",
+    "保存": "Save",
+    "方向已重新分配": "Directions reassigned",
+    "分工已保存，之后不会再被自动重算覆盖": "Assignments saved. Automatic recalculation will not overwrite them.",
+    "不打 CF 的队友在这里标一个「相当于 CF 多少分」（500–4000），排题和画像都按它算。CF 上有实分的人不用标。": "For teammates who do not use Codeforces, set a “CF-equivalent rating” here (500–4000). Problem assignment and skill profile will use it. Leave it blank if their Codeforces rating is available.",
+    "例如 1600": "e.g. 1600",
+    "实力值要是 500 到 4000 之间的数字": "Strength must be a number between 500 and 4000",
+    "正在按分工排题…": "Assigning problems by role…",
+    "基础与模拟": "Basics & simulation",
+    "图论与树": "Graphs & trees",
+    "搜索与构造": "Search & construction",
+    "贪心与思维": "Greedy & thinking",
+    "和": "and",
+    "请输入": "Please enter",
+    "确定": "OK",
+    "加入队员": "Add teammate",
+    "名字随便填，一个人一个名字就行。如果这个名字正好是他的": "Any name works; one name per person is enough. If it happens to be their",
+    "Codeforces 用户名": "Codeforces username",
+    "，会自动抓分数和做题记录；不打 CF 的人（或者想用中文名）直接写名字， 加完在成员卡片上标一个「手动实力」即可参与排题。": ", their rating and submission history will be fetched automatically. For teammates who do not use Codeforces (or prefer a Chinese name), just enter a name and set a “manual strength” on their member card after adding them to include them in problem assignment.",
+    "队友名字": "Teammate name",
+    "必填": "Required",
+    "下面几项全是选填：填对了会顺手把数据抓回来，填错或者查不到就直接": "All fields below are optional. If entered correctly, their data will be fetched automatically. If a field is wrong or cannot be found, it will simply be",
+    "跳过": "skipped",
+    "，人照样加进队伍， 之后在成员卡片上点「补抓平台数据」还能再补。": ", and the teammate will still be added. You can fetch platform data later by clicking “Fetch platform data” on their member card.",
+    "AtCoder 用户名": "AtCoder username",
+    "选填": "Optional",
+    "洛谷 UID": "Luogu UID",
+    "QOJ 用户名": "QOJ username",
+    "手动实力": "Manual strength",
+    "不打 CF 才填": "Only if not on CF",
+    "队内角色": "Team role",
+    "队员": "Member",
+    "队长": "Captain",
+    "教练": "Coach",
+    "取消": "Cancel",
+    "加入": "Add",
+    "例如 tourist，或者 阿杰 / 小李": "e.g. tourist, or Alex / Sam",
+    "例如 chokudai": "e.g. chokudai",
+    "主页地址里的数字，例如 123456": "The number in their profile URL, e.g. 123456",
+    "例如 Qingyu（数据要登录，只作链接）": "e.g. Qingyu (data requires login; link only)",
+    "相当于 CF 多少分，例如 1600": "CF-equivalent rating, e.g. 1600",
+    "至少填一个名字，随便写就行。": "Enter at least one name; any name is fine.",
+    "手动实力要是 500 到 4000 之间的数字（不打 CF 才填）。": "Manual strength must be a number between 500 and 4000 (only needed if not on Codeforces).",
+    "读取中…": "Loading…",
+    "正在加入…": "Adding…",
+    "补抓 AtCoder 数据": "Fetch AtCoder data",
+    "补抓洛谷数据": "Fetch Luogu data",
+    "例如 123456": "e.g. 123456",
+    "（读取失败）": "(Failed to load)",
+    "还没有队伍。点上面的「新建队伍」，然后把队友的账号加进来。": "No teams yet. Click “New team” above, then add your teammates' accounts.",
+    "（没有队伍）": "(No teams)",
+    "还没有做题记录": "No submissions yet",
+    "没有 CF 数据：加人时名字填成 CF 用户名才会抓": "No CF data: enter their Codeforces username when adding them to fetch it",
+    "加人时填 AtCoder 用户名": "Enter their AtCoder username when adding them",
+    "加人时填洛谷 UID": "Enter their Luogu UID when adding them",
+    "改实力": "Edit strength",
+    "设实力": "Set strength",
+    "还没有队员。在上面填个名字（随便写），点「加入」。": "No teammates yet. Enter a name above (any name works) and click “Add”.",
+    "先加队员，再分配方向。": "Add teammates first, then assign directions.",
+    "待分配": "Unassigned",
+    "保存分工": "Save assignments",
+    "放弃修改": "Discard changes",
+    "还没有队员。": "No teammates yet.",
+    "点右上角「排题」，按队内分工给每个人排一份。": "Click “Assign problems” in the top-right corner to give each teammate a set based on their role.",
+    "主攻": "Primary",
+    "副": "Secondary",
+    "综合": "Overall",
+    "先贴点东西进来。": "Paste something first.",
+    "这个题单已经全做完了。": "You have completed every problem in this list.",
+    "题单": "Problem list",
+    "浏览器不让复制，手动选一下吧。": "The browser blocked copying. Please select the text and copy it manually.",
+    "这个题单": "this problem list",
+    "题单已删除": "Problem list deleted",
+    "换一套": "New set",
+    "拼一套": "Assemble a set",
+    "难度待定": "Difficulty TBD",
+    "Codeforces 那边你选的那类最近没有没打过的场，这轮换成了别的类别": "Codeforces had no recent unsolved contests in the category you selected, so another category was used this round.",
+    "AtCoder 同理，这轮换成了别的类别": "Likewise, AtCoder had none in that category, so another category was used this round.",
+    "待定": "TBD",
+    "其他": "Other",
+    "时间未知": "Time unknown",
+    "还没动过": "Not started",
+    "没有符合条件的比赛，换个分类或状态试试。": "No matching contests. Try a different category or status.",
+    "全部标签": "All tags",
+    "没有符合条件的题，把条件放宽一点试试。": "No matching problems. Try loosening the filters.",
+    "（这题你做过）": "(You have solved this problem)",
+    "未知": "Unknown",
+    "正在屏蔽这道题": "Blocking this problem",
+    "已屏蔽，这道题不会再出现": "Blocked. This problem will no longer appear.",
+    "屏蔽失败": "Failed to block",
+    "正在挑一道替换的题…": "Finding a replacement problem…",
+    "没有换成功": "Could not swap the problem",
+    "已换回系统推荐的题": "Restored the system-recommended problem",
+    "还原失败": "Failed to restore",
+    "已放到本阶段最后": "Moved to the end of this stage",
+    "已取消「放到最后」": "Removed from the end of the stage",
+    "已恢复推荐": "Restored the recommendation",
+    "恢复失败": "Failed to restore",
+    "AI 配置已保存": "AI settings saved",
+    "（缓存）": "(cached)",
+    "没抓到任何比赛。": "No contests were fetched.",
+    "就是今天": "Today",
+    "模型正在排计划，一般半分钟以内…": "The model is building your plan. This usually takes under half a minute…",
+    "先填 Codeforces 用户名。": "Enter a Codeforces username first.",
+    "先加至少一场未来的比赛。": "Add at least one upcoming contest first.",
+    "还没配 AI Key：去「设置 → AI 题解」填一个，这里就能用同一份配置。": "No AI key configured yet. Add one in “Settings → AI Solutions” and the same configuration will be used here.",
+    "用的是「设置 → AI 题解」里那份配置。": "Using the configuration from “Settings → AI Solutions”.",
+    "比赛名填一下，比如「ICPC 2026 上海站」。": "Enter a contest name, e.g. “ICPC 2026 Shanghai”.",
+    "日期选一下。": "Select a date.",
+    "VP 列表里没抓到未来的比赛（QOJ 的 VP 库多半没有日期），手填吧。": "No upcoming contests were found in the VP list (QOJ's VP archive usually has no dates). Enter one manually.",
+    "从最近的区域赛里选一场…": "Choose from recent regionals…",
+    "每周题量已改。去「训练计划」点一次「重新生成计划」，题单会按新题量重排。": "Weekly volume changed. Click “Regenerate plan” on the “Training plan” page to rebuild the list for the new volume.",
+    "暂无赛程。": "No contests scheduled.",
+    "虚拟赛进行中。做完一题就去 Codeforces 提交，提交记录会自动同步回来做复盘。": "Virtual contest in progress. Solve a problem and submit it on Codeforces; your submissions will sync back automatically for the review.",
+    "虚拟赛": "Virtual contest",
+    "暂时没有合适的场次。可能是目标区间里合适的比赛都打过了，调整一下目标 rating 再试。": "No suitable contests right now. You may have already completed all eligible contests in your target range; adjust your target rating and try again.",
+    "解出题目": "Problems solved",
+    "难度加权": "Difficulty-weighted",
+    "没有解出": "Unsolved",
+    "用时": "Time spent",
+    "最后一次提交": "Last submission",
+    "卡住的题": "Stuck on",
+    "全部尝试过": "All attempted",
+    "未尝试": "Not attempted",
+    "时间到": "Time's up",
+    "正在开赛": "Starting contest",
+    "开赛失败": "Failed to start",
+    "正在复盘": "Building review",
+    "复盘完成": "Review ready",
+    "复盘失败": "Review failed",
+    "题": "problems",
+    "次": "times",
+    "道": "problems",
+    "分": "pts",
+    "天": "days",
+    "人": "people",
+    "场": "contests",
+    "年": "years",
+    "月": "months",
+    "日": "Sun",
+    "秒": "seconds",
+    "分钟": "minutes",
+    "首次通过的题数": "First-time accepted submissions",
+    "提交次数": "Submissions",
+    "AI 题解": "AI solution",
+    "AI 题解 ✓": "AI solution ✓",
+    "AI 已经写过这道题了，点开看思路和代码": "AI has already written a solution for this problem. Open it to see the approach and code.",
+    "让 AI 写一份思路 + 代码": "Ask AI for an approach and code",
+    "默认模型": "Default model",
+    "还没填 API Key，填完才能生成题解。": "No API key yet. Add one to generate solutions.",
+    "先填上你的 Codeforces 用户名": "Enter your Codeforces username first",
+    "还没配置 AI 接口。去「设置 → AI 题解」填一个 API Key。": "AI is not configured yet. Add an API key in “Settings → AI Solutions”.",
+    "今天没有安排题目": "No problems scheduled for today",
+    "今天这些题的题解都已经生成过了": "Solutions have already been generated for all of today's problems",
+    "还没有代码": "No code yet",
+    "代码已复制": "Code copied",
+    "复制失败，手动选一下吧": "Copy failed. Please copy it manually.",
+    "重新生成": "Regenerate",
+    "生成题解": "Generate solution",
+    "（模型没给思路）": "(The model did not provide an approach)",
+    "热身": "Warm-up",
+    "找回手感": "Get back into the groove",
+    "这一段的主战场": "Your main training zone",
+    "冲刺": "Sprint",
+    "踮脚够得着": "Just within reach",
+    "先生成训练计划，再来排日程。": "Generate a training plan before scheduling.",
+    "休息": "Rest",
+    "点任意一天可标记「这天没空」，后面的安排会自动顺延，总题量不变": "Click any day to mark it as unavailable. Later assignments shift automatically; the total number of problems stays the same.",
+    "已从这天移除": "Removed from this day",
+    "移除失败": "Failed to remove",
+    "这天不安排任务": "No tasks scheduled for this day",
+    "不在计划时间范围内": "Outside the plan period",
+    "这天属于每周固定休息，取消上面「每周固定休息」里的勾选即可恢复": "This is a weekly rest day. Uncheck it under “Weekly rest days” above to restore tasks.",
+    "这天恢复做题": "Resume tasks on this day",
+    "这天不做题": "No tasks on this day",
+    "这天休息，题目会自动顺延到后面，总量不变。": "Rest day. Problems will shift to later days automatically; the total stays the same.",
+    "这一天没有安排题目。": "No problems are scheduled for this day.",
+    "这天已经过去，题目锁定了——改题量、休息日、换一道都不会再动它，待补题也只按这里的记录算。": "This day is in the past and its problems are locked. Changing your weekly volume, rest days, or swapping problems will no longer affect it, and make-up problems are calculated from the record here.",
+    "接下来的安排（点一行可以跳到那天）": "Upcoming schedule (click a row to jump to that day)",
+    "先在设置里填 Codeforces 用户名，才能重排日程。": "Enter a Codeforces username in Settings before rescheduling.",
+    "目标 rating 请填 800 到 4000 之间的数字，再重排。": "Enter a target rating between 800 and 4000 before rescheduling.",
+    "从今天重新排一遍？": "Reschedule from today?",
+    "· 过去的日期钉子全部拔掉，日历从今天重新开始铺": "· All past date pins will be removed, and the calendar will restart from today",
+    "· 旧日程自动收进「待补题」的那些会清掉（你自己手动加的、已经补掉的都留着）": "· Make-up problems automatically collected from the old schedule will be cleared (ones you added manually or already completed are kept)",
+    "· 你点过的勾不动，做题记录也不动": "· Your checkmarks and submission history will not change",
+    "按当前目标分和每周题量重新生成一份计划。": "Regenerate a plan using your current target rating and weekly volume.",
+    "重排中…": "Rescheduling…",
+    "已从今天重排。": "Rescheduled from today.",
+    "（这是上次的结果，刚才没连上 GitHub）": "(This is the previous result; GitHub could not be reached just now)",
+    "安装包": "installer",
+    "这版改了什么": "What changed in this release",
+    "收起更新说明": "Hide release notes",
+    "去下载": "Download",
+    "周日": "Sun",
+    "周一": "Mon",
+    "周二": "Tue",
+    "周三": "Wed",
+    "周四": "Thu",
+    "周五": "Fri",
+    "周六": "Sat",
+    "一": "Mon",
+    "二": "Tue",
+    "三": "Wed",
+    "四": "Thu",
+    "五": "Fri",
+    "六": "Sat",
+    "做过但没通过的题（建议优先补齐）：": "Attempted but unsolved (review these first):",
+    "重点补强：": "Key areas to strengthen:",
+    "还原": "Restore",
+    "换回系统推荐的那道题": "Restore the system-recommended problem",
+    "换一道": "Swap",
+    "换一道同方向、难度差不多的题": "Swap for a problem with the same topic and similar difficulty",
+    "取消「放到最后」": "Undo “move to end”",
+    "放最后": "Move to end",
+    "挪到本阶段最后再做": "Move to the end of this stage",
+    "永久屏蔽这道题，以后不再推荐": "Block this problem permanently; it will never be recommended again",
+    "恢复": "Restore",
+    "方向": "Direction",
+    "差": "Difference",
+    "同一道题谁先做出来": "Who solved each shared problem first",
+    "题号": "Problem ID",
+    "题名": "Problem name",
+    "难度": "Difficulty",
+    "谁先": "First",
+    "导出图片（SVG）": "Export image (SVG)",
+    "比赛": "Contest",
+    "时间": "Time",
+    "涨跌": "Change",
+    "题量": "Problems",
+    "赛前两周手感": "Form 2 weeks before contest",
+    "各方向 75 分位每周记一次，攒够两周才能看变化（现在是第": "Each direction's 75th percentile is recorded weekly; it takes two weeks to see the trend (currently week",
+    "份）。": ").",
+    "排进今天": "Schedule today",
+    "编辑": "Edit",
+    "删除": "Delete",
+    "勾上表示已经补完了": "Check to mark as reviewed",
+    "改这道题": "Edit this problem",
+    "链接": "Link",
+    "备注": "Note",
+    "例如：卡在第三步，看题解": "e.g. stuck on step 3, read the editorial",
+    "把「拼好题」拼出来的一套存进来，或者从别处复制的题单直接贴进来。": "Save a set assembled in “Mashup”, or paste a problem list copied from elsewhere.",
+    "，已经全做完了": ", all done",
+    "移除": "Remove",
+    "现在标的是": "Currently set to",
+    "。填新数字覆盖，留空清除（回到 CF 实分）。": ". Enter a new number to override, or leave blank to clear it (back to the actual Codeforces rating).",
+    "不打 CF 的队友在这里标一个「相当于 CF 多少分」（500–4000），排题和知识画像都按它算。CF 上有实分的人不用标。": "For teammates who do not use Codeforces, set a “CF-equivalent rating” here (500–4000). Problem assignment and skill profile will use it. Leave it blank if their Codeforces rating is available.",
+    "填": "Enter",
+    "的 AtCoder 用户名，留空则跳过 AtCoder。": " the AtCoder username; leave blank to skip AtCoder.",
+    "的洛谷 UID（主页地址里的数字），留空则跳过洛谷。": " the Luogu UID (the number in their profile URL); leave blank to skip Luogu.",
+    "手动标注的实力——不打 CF，排题和画像都按这个分算": "Manually set strength — for teammates not on CF; used for problem assignment and skill profile",
+    "移出": "Remove",
+    "做题": "Solved",
+    "近 7 天": "Last 7 days",
+    "给不打 CF 的队友标一个「相当于 CF 多少分」": "Set a CF-equivalent rating for a teammate who does not use Codeforces",
+    "补抓平台数据": "Fetch platform data",
+    "分工直接在表里改：下拉换主攻，点名字切副攻。一个人可以同时主攻几个方向， 加新方向不会动之前排好的。改完点「保存分工」， 保存后就不会因为加人或重算被自动覆盖；想全盘按数据重算，点右上角「重新分配方向」。": "Edit assignments directly in the table: use the dropdown to change the primary, and click a name to toggle secondary. One person can be primary for several directions, and adding a direction will not affect earlier assignments. Click “Save assignments” when done; saved assignments will not be overwritten by new members or recalculation. To recalculate everything from data, click “Reassign directions” in the top-right corner.",
+    "disabled title=\"这个人已经是这个方向的主攻\"": "disabled title=\"This teammate is already the primary for this direction\"",
+    "title=\"点一下设为副攻 / 再点取消\"": "title=\"Click to set as secondary / click again to clear\"",
+    "这个人已经是这个方向的主攻": "This teammate is already the primary for this direction",
+    "点一下设为副攻 / 再点取消": "Click to set as secondary / click again to clear",
+    "累计做题": "Total solved",
+    "数据来源": "Data sources",
+    "强项": "Strengths",
+    "正在拼…": "Assembling…",
+    "合计": "Total",
+    "这一套（按难度从小到大）": "This set (in ascending difficulty)",
+    "先在上面填 Codeforces 用户名，比赛清单跟着账号走。": "Enter a Codeforces username above first; the contest list follows your account.",
+    "还没加比赛。加一场或多场区域赛，AI 会按日期排备赛计划。": "No contests added yet. Add one or more regionals, and AI will build a prep plan around their dates.",
+    "删": "Delete",
+    "删掉这场": "Remove this contest",
+    "AI 备赛方案": "AI contest prep plan",
+    "赛前清单": "Pre-contest checklist",
+    "风险提示": "Risk notes",
+    "提前结束并复盘": "Finish early and review",
+    "推荐场次": "Recommended contests",
+    "开始虚拟赛": "Start virtual contest",
+    "查看比赛": "View contest",
+    "往次虚拟赛": "Past virtual contests",
+    "进度和复盘都存在本地，随时可以回看。": "Progress and reviews are stored locally and can be revisited anytime.",
+    "比赛页": "Contest page",
+    "看复盘": "View review",
+    "虚拟赛进行中": "Virtual contest in progress",
+    "少": "Less",
+    "多": "More",
+    "过题数": "Problems solved",
+    "提交数": "Submissions",
+    "去题目页": "Go to problem page",
+    "关闭": "Close",
+    "· 没取到题面，凭题号生成": "· Statement unavailable; generated from the problem ID",
+    "复制": "Copy",
+    "复制题单": "Copy problem list",
+    "让 AI 把这些题的思路和代码都写出来": "Ask AI to write approaches and code for all of these problems",
+    "距计划结束": "Time left in plan",
+    "计划已到期": "Plan overdue",
+    "落后": "Behind",
+    "超前": "Ahead",
+    "跟得上计划": "On track",
+    "今天是计划的最后一天": "Today is the last day of the plan",
+    "计划里的题都做完了": "All problems in the plan are done",
+    "选一个方向，临时加三道题进今天": "Choose a direction to add three problems to today",
+    "额外安排（从补题队列排进来的）": "Additional problems (scheduled from the review queue)",
+    "· 已锁定": "· Locked",
+    "原因，例如：聚餐（可留空）": "Reason, e.g. dinner with friends (optional)",
+    "打开下载页面": "Open download page",
+    "这个版本先不提醒": "Skip this version",
+    "当前水平": "Overview",
+    "目标设置": "Goal settings",
+    "训练": "Training",
+    "训练计划": "Training plan",
+    "团队训练": "Team training",
+    "训练日程": "Schedule",
+    "备赛计划": "Contest prep plan",
+    "补题队列": "Review queue",
+    "待补题": "Make-up problems",
+    "题库": "Problems",
+    "历年比赛": "Past contests",
+    "拼好题": "Mashup",
+    "我的题单": "My lists",
+    "能力画像": "Skill profile",
+    "数据": "Data",
+    "成长": "Growth",
+    "做题记录": "Solved problems",
+    "活动记录": "Activity",
+    "比赛日历": "Contest calendar",
+    "VP 查询": "VP lookup",
+    "虚拟参赛": "Virtual contests",
+    "平台数据": "Platform stats",
+    "帮助": "Help",
+    "设置": "Settings",
+    "ACM 训练台": "ACM Training Hub",
+    "目标": "Target",
+    "已达目标": "Target reached",
+    "还没设目标": "No target set",
+    "分 · 已经翻过最后一站": "pts · past the final stop",
+    "题已通过": "Problems solved",
+    "未绑定": "Not linked",
+    "未绑定账号": "Account not linked",
+    "平台战绩": "Platform performance",
+    "过题分布": "Solved distribution",
+    "各平台过题数占比": "Share of solved problems by platform",
+    "今日进度": "Today's progress",
+    "本周训练量": "This week's training",
+    "日一二三四五六": "SunMonTueWedThuFriSat",
+    "题已挑战": "Problems attempted",
+    "次提交": "Submissions",
+    "Rating排名": "Rating rank",
+    "未评定": "Unrated",
+    "入门": "Beginner",
+    "普及−": "Elementary−",
+    "普及": "Elementary",
+    "普及+/提高−": "Elementary+/Intermediate−",
+    "提高": "Intermediate",
+    "提高+/省选−": "Intermediate+/Advanced−",
+    "省选/NOI−": "Advanced/NOI−",
+    "数据要登录": "Data requires login",
+    "QOJ 不公开用户统计，点下面的链接去主页看通过数与提交记录。": "QOJ does not expose user statistics. Open the profile link below to see solved counts and submission history.",
+    "打开 QOJ 主页": "Open QOJ profile",
+    "洛谷难度分布": "Luogu difficulty distribution",
+    "同步中…": "Syncing…",
+    "正在抓取，只请求一次…": "Fetching; this only takes one request…",
+    "已绑定": "Linked",
+    "QOJ 用户名在个人主页地址栏里：qoj.ac/user/profile/": "The QOJ username appears in the profile URL: qoj.ac/user/profile/",
+    "用户名": "username",
+    "。QOJ 的用户数据（通过题数等）要登录才能访问，抓不了——绑定后会在「平台数据」里放一个直达主页的卡片。": ". QOJ user data (such as solved counts) requires login and cannot be fetched. Once linked, a shortcut card to the profile will appear in “Platform stats”.",
+    "还没抓过洛谷题库。": "The Luogu problem catalog has not been fetched yet.",
+    "抓取中…": "Fetching…",
+    "先填 AtCoder 用户名再同步。": "Enter an AtCoder username before syncing.",
+    "先在上面填 Codeforces 用户名——AtCoder 的记录要挂在这个账号下面。": "Enter a Codeforces username above first — AtCoder records are attached to that account.",
+    "正在抓题库和提交记录，第一次会慢一点…": "Fetching the problem catalog and submissions. The first run may be slower…",
+    "填上 AtCoder 用户名并同步一次，题单里才会有 AtCoder 的题。": "Enter and sync an AtCoder username once for AtCoder problems to appear in the plan.",
+    "洛谷题进题单之前，先到下面「洛谷」那里抓一次题库（约 1 分钟）。": "Before Luogu problems can enter the plan, fetch the Luogu catalog below (about 1 minute).",
+    "请填 0 到 2000 之间的数字。": "Enter a number between 0 and 2000.",
+    "已关闭排除，正在重新生成计划…": "Exclusion disabled. Regenerating the plan…",
+    "已关闭排除。所有做过的题都会计入水平评估。": "Exclusion disabled. All solved problems will count toward your skill assessment.",
+    "请填 10 到 90 之间的数字。": "Enter a number between 10 and 90.",
+    "正在训练，可以去做别的，跑完会停。": "Training is running. You can do something else; it will stop when finished.",
+    "已启用": "Enabled",
+    "未启用（没明显超过基线）": "Disabled (no clear improvement over baseline)",
+    "请填 20 到 2000 之间的数字。": "Enter a number between 20 and 2000.",
+    "正在启动训练…": "Starting training…",
+    "跟随系统默认浏览器": "Use the system default browser",
+    "现在跟随系统默认浏览器。在下面选一个，以后点题目、比赛这些外链就直接用它打开。": "Currently using the system default browser. Choose one below to open problem and contest links with it.",
+    "以后外链用系统默认浏览器打开": "Always open external links in the system default browser",
+    "当前页面弹不出系统的文件选择框，请在桌面版里选。": "The system file picker cannot open on this page. Please choose in the desktop app.",
+    "未连接": "Not connected",
+    "全部方向": "All directions",
+    "全部年份": "All years",
+    "当前筛选没有题目，没什么可导出的": "No problems match the current filter, so there is nothing to export",
+    "| 题号 | 题名 | 难度 | 方向 |": "| Problem ID | Problem name | Difficulty | Direction |",
+    "默认关闭。设好时间后，到点当天还有没打勾的题才会提醒。": "Off by default. Once a time is set, you will be reminded only if some of today's problems are still unchecked.",
+    "（今天还没提醒过）": "(No reminder yet today)",
+    "ACM 训练台：做完记得回来打勾。": "ACM Training Hub: remember to come back and check off problems when you finish.",
+    "先选一个时间。": "Choose a time first.",
+    "已关闭提醒": "Reminder disabled",
+    "正在备份…": "Backing up…",
+    "正在导出…": "Exporting…",
+    "已导出：设置、勾选进度、屏蔽表、虚拟赛记录、做题手感都在里面（AI 的 API Key 没有导出，换电脑后要重新填）。": "Exported: settings, checked progress, blocklist, virtual contest history, and problem feedback are included. The AI API key is not exported; re-enter it on a new computer.",
+    "正在导入…": "Importing…",
+    "导入失败": "Import failed",
+    "正在问 GitHub…": "Checking GitHub…",
+    "没问出结果——多半是没网，或者 GitHub 这会儿不通。": "Could not get a result — likely no network connection or GitHub is unreachable right now.",
+    "今天没有安排题目。": "No problems scheduled for today.",
+    "秒了": "Instant",
+    "刚好": "Just right",
+    "卡住": "Stuck",
+    "看题解": "Checked editorial",
+    "和上一轮持平": "Same as the previous round",
+    "，一次过变多了": ", more first-try solves",
+    "，一次过变少了": ", fewer first-try solves",
+    "成长曲线还没画出来，先去「成长」页看一眼。": "The growth curve has not been drawn yet. Take a look at the “Growth” page first.",
+    "按阶段看": "By stage",
+    "按天看": "By day",
+    "洛谷做过": "Solved on Luogu",
+    "已放最后": "Moved to end",
+    "还没有可用的过题数据。": "No solved-problem data available yet.",
+    "没有可分析的数据。": "No data to analyze yet.",
+    "（还没有题单）": "(No problem lists yet)",
+    "还没有题单。点「新建题单」把复制来的题单贴进去，或者到「拼好题」里拼一套再点「存成题单」。": "No problem lists yet. Click “New list” to paste a copied problem list, or assemble a set in “Mashup” and click “Save as list”.",
+    "正在抓 QOJ 和 CF 的区域赛列表，第一次要几秒…": "Fetching the QOJ and CF regional contest lists. The first run takes a few seconds…",
+    "没有匹配的比赛名。换个关键词试试，比如「Shenyang」「Invitational」。": "No matching contest names. Try another keyword, such as “Shenyang” or “Invitational”.",
+    "时间未定（VP 库）": "Time TBD (VP archive)",
+    "还没有比赛。上面加一场，或者点「从 VP 列表挑」从抓到的区域赛里选。": "No contests yet. Add one above, or click “Pick from VP list” to choose from fetched regionals.",
+    "比赛日期改过了，这份方案还是按旧日期排的，重新点一次「AI 定制训练计划」更准。": "The contest date has changed, but this plan is still based on the old date. Click “AI custom training plan” again for a more accurate plan.",
+    "单人训练（这个阶段没有团队合练）": "Individual training (no team practice in this phase)",
+    "进行中": "In progress",
+    "正在让 AI 写题解…（一道题通常十几秒到一分钟）": "AI is writing the solution… (usually 10–60 seconds per problem)",
+    "还没有题解。点下面的「生成题解」，AI 会给出思路和代码。": "No solution yet. Click “Generate solution” below and AI will provide an approach and code.",
+    "今天": "Today",
+    "还没有训练计划。在下面的「设定目标」里填好目标分数、点「生成训练计划」，这里就会显示今天该做哪几题。": "No training plan yet. Set a target rating under “Goal settings” below and click “Generate training plan” to see today's problems here.",
+    "计划里的题都做完了。想再来一轮，就在「设定目标」里点「重新生成计划」。": "You have finished all the problems in this plan. To start another round, click “Regenerate plan” under “Goal settings”.",
+    "计划的排期已经走完了，但还有题没做完。点「重新生成计划」可以重新排一份。": "The plan's schedule has ended, but some problems are still unfinished. Click “Regenerate plan” to create a new schedule.",
+    "加载账号数据后，这里会显示你的爬升轨道。": "Your climb track will appear here after account data is loaded.",
+    "暂无数据": "No data yet",
+    "在「设置」里填上各个平台的 ID，这里就会画出过题分布。": "Enter your IDs for each platform in “Settings” to see the solved-problem distribution here.",
+    "今天没有安排题目。先在「目标设置」里生成一份训练计划。": "No problems scheduled for today. Generate a training plan in “Goal settings” first.",
+    "活动数据还没拉回来。": "Activity data has not been loaded yet.",
+    "队列是空的，没有欠着的题。": "The queue is empty. Nothing is due for review.",
+    "接下来": "Upcoming",
+    "还没拿到赛程，去「比赛日历」看看。": "No contest schedule loaded yet. Take a look at “Contest calendar”.",
+    "还没有同步任何平台。到「设置」里填入洛谷或牛客的用户 ID，点同步即可。": "No platforms synced yet. Enter your Luogu or Nowcoder user ID in “Settings” and click Sync.",
+    "赛前热身": "Pre-contest warm-up",
+    "比赛当天别碰新知识点，这两道热热身就行。": "Don't learn anything new on contest day; just warm up with these two problems.",
+    "日程还没排出来，先生成计划。": "The schedule has not been generated yet. Generate a plan first.",
+    "从今天重新排一遍？ · 过去的日期钉子全部拔掉，日历从今天重新开始铺 · 旧日程自动收进「待补题」的那些会清掉（你自己手动加的、已经补掉的都留着） · 你点过的勾不动，做题记录也不动 · 按当前目标分和每周题量重新生成一份计划。": "Reschedule from today? · All past date pins will be removed and the calendar will restart from today · Make-up problems automatically collected from the old schedule will be cleared (ones you added manually or already completed are kept) · Your checkmarks and submission history will not change · Regenerate a plan using your current target rating and weekly volume."
+  },
+  "templates": [
+    {
+      "zh": "{0}（已等待 {1} 秒）",
+      "en": "{0} (waited {1}s)"
+    },
+    {
+      "zh": "请求失败（HTTP {0}）",
+      "en": "Request failed (HTTP {0})"
+    },
+    {
+      "zh": "{0} 分 {1} 秒",
+      "en": "{0}m {1}s"
+    },
+    {
+      "zh": "{0} 小时 {1} 分",
+      "en": "{0}h {1}m"
+    },
+    {
+      "zh": "还有 {0} 天 {1} 小时",
+      "en": "{0}d {1}h left"
+    },
+    {
+      "zh": "还有 {0} 小时 {1} 分",
+      "en": "{0}h {1}m left"
+    },
+    {
+      "zh": "还有 {0} 分钟",
+      "en": "{0} min left"
+    },
+    {
+      "zh": "共提交 {0} 次",
+      "en": "{0} submissions in total"
+    },
+    {
+      "zh": "共 {0} 场 rated 比赛，最近一次 {1} 分（{2}）",
+      "en": "Total: {0} rated contests, latest: {1} pts ({2})"
+    },
+    {
+      "zh": "{0} · 数据更新于 {1}",
+      "en": "{0} · Data updated at {1}"
+    },
+    {
+      "zh": "已同步 {0} 的数据",
+      "en": "Synced {0}'s data"
+    },
+    {
+      "zh": "生成失败：{0}",
+      "en": "Generation failed: {0}"
+    },
+    {
+      "zh": "生成训练计划失败：{0}",
+      "en": "Failed to generate training plan: {0}"
+    },
+    {
+      "zh": "目标 +{0}",
+      "en": "Target +{0}"
+    },
+    {
+      "zh": "已完成 {0}/{1} 题。",
+      "en": "{0}/{1} problems completed."
+    },
+    {
+      "zh": "计划定下时 {0} 分 → {1} 分（{2}）。",
+      "en": "At plan creation: {0} pts → {1} pts ({2})."
+    },
+    {
+      "zh": "当前 {0} 分 → 目标 {1} 分（{2}）。",
+      "en": "Current: {0} pts → Target: {1} pts ({2})."
+    },
+    {
+      "zh": "你现在的分数是 {0} 分（{1}{2}）。计划不会自己变——想按现在的分数重挑一批，点右上角「重新生成计划」。",
+      "en": "Your current rating is {0} pts ({1}{2}). The plan does not change on its own — to repick a set for your current rating, click “Regenerate plan” in the top-right corner."
+    },
+    {
+      "zh": "按每周 {0} 题估算，全程约 {1} 题、{2} 周，分 {3} 个阶段推进。",
+      "en": "At {0} problems per week, the plan totals about {1} problems over {2} weeks in {3} stages."
+    },
+    {
+      "zh": "失败 {0} 次",
+      "en": "Failed attempts: {0}"
+    },
+    {
+      "zh": "这份计划覆盖 {0} 个算法方向{1}。标签已隐藏，自己判断怎么做。",
+      "en": "This plan covers {0} algorithm directions{1}. Tags are hidden; decide on your own how to solve each problem."
+    },
+    {
+      "zh": "，其中 {0} 个你还没碰过",
+      "en": ", {0} of which you have not tried yet"
+    },
+    {
+      "zh": "{0} · 练 {1} ~ {2} 分",
+      "en": "{0} · Practice {1}–{2} pts"
+    },
+    {
+      "zh": "约 {0} 题 / {1} 周 · 该区间还有 {2} 道你没做过的题{3}",
+      "en": "About {0} problems / {1} weeks · {2} unsolved problems remain in this range{3}"
+    },
+    {
+      "zh": "目标水平 {0}",
+      "en": "Target level {0}"
+    },
+    {
+      "zh": "· 筛选后显示 {0} 题",
+      "en": "· {0} problems after filtering"
+    },
+    {
+      "zh": "{0} · {1}{2} · {3} 题",
+      "en": "{0} · {1}{2} · {3} problems"
+    },
+    {
+      "zh": "做过 {0} 题 · 75 分位 {1} · 最高 {2}",
+      "en": "Solved {0} problems · 75th percentile {1} · Max {2}"
+    },
+    {
+      "zh": "已给今天加了 {0} 道「{1}」的题。",
+      "en": "Added {0} “{1}” problems to today."
+    },
+    {
+      "zh": "加题失败：{0}",
+      "en": "Failed to add problems: {0}"
+    },
+    {
+      "zh": "（AtCoder 难度 {0}）",
+      "en": "(AtCoder difficulty {0})"
+    },
+    {
+      "zh": "AtCoder 题{0}，已折算成练习区间里的分值",
+      "en": "AtCoder problem {0}, converted to the practice score scale"
+    },
+    {
+      "zh": "（洛谷难度：{0}）",
+      "en": "(Luogu difficulty: {0})"
+    },
+    {
+      "zh": "洛谷题{0}，已折算成练习区间里的分值",
+      "en": "Luogu problem {0}, converted to the practice score scale"
+    },
+    {
+      "zh": "AtCoder 自己的难度估计（Kenkoooo），折算成练习分值是 {0}",
+      "en": "AtCoder's own difficulty estimate (Kenkoooo), converted to a practice score of {0}"
+    },
+    {
+      "zh": "{0} 次通过",
+      "en": "{0} accepted submissions"
+    },
+    {
+      "zh": "洛谷上的通过提交数，难度档：{0}",
+      "en": "Accepted submissions on Luogu; difficulty tier: {0}"
+    },
+    {
+      "zh": "洛谷难度档：{0}",
+      "en": "Luogu difficulty tier: {0}"
+    },
+    {
+      "zh": "{0} 人过",
+      "en": "{0} solved"
+    },
+    {
+      "zh": "已切换到 {0}",
+      "en": "Switched to {0}"
+    },
+    {
+      "zh": "正在读 {0} 的数据",
+      "en": "Loading {0}'s data"
+    },
+    {
+      "zh": "已对比 {0}",
+      "en": "Compared with {0}"
+    },
+    {
+      "zh": "{0}（{1} 分，通过 {2} 题） 对比",
+      "en": "{0} ({1} pts, {2} problems solved) vs."
+    },
+    {
+      "zh": "{0}（{1} 分，通过 {2} 题）。",
+      "en": "{0} ({1} pts, {2} problems solved)."
+    },
+    {
+      "zh": "两人都做过的题 {0} 道，下面列最近 20 道。",
+      "en": "Shared solved problems: {0}. The 20 most recent are listed below."
+    },
+    {
+      "zh": "最近 {0} 周共做 {1} 题{2}；同期打了 {3} 场 rated，合计{4} 分。",
+      "en": "Over the last {0} weeks you solved {1} problems{2}; you entered {3} rated contests during the same period, for a net change of {4} pts."
+    },
+    {
+      "zh": "，平均难度 {0} 分",
+      "en": ", average difficulty {0} pts"
+    },
+    {
+      "zh": "涨 {0}",
+      "en": "+{0}"
+    },
+    {
+      "zh": "掉 {0}",
+      "en": "−{0}"
+    },
+    {
+      "zh": "{0} 起这一周：{1} 题{2}",
+      "en": "Week starting {0}: {1} problems{2}"
+    },
+    {
+      "zh": "，平均 {0} 分",
+      "en": ", average {0} pts"
+    },
+    {
+      "zh": "{0}：{1} 分",
+      "en": "{0}: {1} pts"
+    },
+    {
+      "zh": "，虚线是 {0} 的每周题量",
+      "en": ", the dashed line shows {0}'s weekly problem count"
+    },
+    {
+      "zh": "柱子是一周做通过的题数（颜色按当周平均难度），上面的小圆点是比赛，写着这场涨跌多少分{0}。",
+      "en": "Bars show the number of problems solved in a week (colored by that week's average difficulty); dots above are contests and show the rating change{0}."
+    },
+    {
+      "zh": "{0} 题",
+      "en": "{0} problems"
+    },
+    {
+      "zh": "{0} 分",
+      "en": "{0} pts"
+    },
+    {
+      "zh": "对比 {0} 周前和这一周的各方向 75 分位。",
+      "en": "Each direction's 75th percentile {0} weeks ago compared with this week."
+    },
+    {
+      "zh": "另有 {0} 道题在题库里查不到（没有难度标签），已隐藏。",
+      "en": "{0} problems could not be found in the problem bank (no difficulty tags) and are hidden."
+    },
+    {
+      "zh": "提交过但没通过的题有 {0} 道。补出来的会自动出队；暂时不想看就点「已补」。{1}",
+      "en": "There are {0} attempted but unsolved problems. Ones you solve leave the queue automatically; click “Reviewed” when you no longer want to see an item for now.{1}"
+    },
+    {
+      "zh": "这一队是空的：提交过但没通过的题都处理完了。{0}",
+      "en": "This queue is empty: all attempted but unsolved problems have been handled.{0}"
+    },
+    {
+      "zh": "失败 {0} 次{1}",
+      "en": "Failed attempts: {0}{1}"
+    },
+    {
+      "zh": "· 搁置 {0} 天",
+      "en": "· Idle for {0} days"
+    },
+    {
+      "zh": "各方向 75 分位每周记一次，攒够两周才能看变化（现在是第 {0} 份）。",
+      "en": "Each direction's 75th percentile is recorded weekly; it takes two weeks to see the trend (currently week {0})."
+    },
+    {
+      "zh": "待补题读取失败：{0}",
+      "en": "Failed to load make-up problems: {0}"
+    },
+    {
+      "zh": "当前看的是「{0}」，{1} 道（待补 {2} · 已补 {3}）{4}。",
+      "en": "Viewing “{0}”: {1} items (to review {2} · reviewed {3}){4}."
+    },
+    {
+      "zh": "，其中 {0} 道是从训练日程自动收进来的",
+      "en": ", {0} of which were collected automatically from the training schedule"
+    },
+    {
+      "zh": "原定 {0}",
+      "en": "Originally scheduled for {0}"
+    },
+    {
+      "zh": "，{0} 道已经在清单里了",
+      "en": ", {0} already in the list"
+    },
+    {
+      "zh": "加了 {0} 道{1}。",
+      "en": "Added {0} problems{1}."
+    },
+    {
+      "zh": "收进来 {0} 道没做完的题。",
+      "en": "Collected {0} unfinished problems."
+    },
+    {
+      "zh": "清掉了 {0} 道已补的题。",
+      "en": "Cleared {0} reviewed problems."
+    },
+    {
+      "zh": "把「{0}」从待补题里删掉？",
+      "en": "Delete “{0}” from make-up problems?"
+    },
+    {
+      "zh": "一共通过 {0} 道题，下面是最近的 {1} 道（按通过时间从近到远）。",
+      "en": "{0} problems solved in total; showing the latest {1}, most recently solved first."
+    },
+    {
+      "zh": "读取做题记录失败：{0}",
+      "en": "Failed to load solved history: {0}"
+    },
+    {
+      "zh": "题单读取失败：{0}",
+      "en": "Failed to load problem lists: {0}"
+    },
+    {
+      "zh": "，还剩 {0} 道",
+      "en": ", {0} remaining"
+    },
+    {
+      "zh": "{0}：共 {1} 道，做完 {2} 道{3}。",
+      "en": "{0}: {1} problems in total, {2} completed{3}."
+    },
+    {
+      "zh": "删除队伍「{0}」？ 只删这支队伍和它的分工记录，队员各自的训练计划、做题进度都不动。",
+      "en": "Delete team “{0}”? Only this team and its assignment records will be deleted; members' individual training plans and progress will not be affected."
+    },
+    {
+      "zh": "分配失败：{0}",
+      "en": "Assignment failed: {0}"
+    },
+    {
+      "zh": "保存失败：{0}",
+      "en": "Save failed: {0}"
+    },
+    {
+      "zh": "设定 {0} 的实力",
+      "en": "Set {0}'s strength"
+    },
+    {
+      "zh": "{0} 的实力已标为 ≈ CF {1}",
+      "en": "{0}'s strength set to ≈ CF {1}"
+    },
+    {
+      "zh": "{0} 的手动实力已清除",
+      "en": "{0}'s manual strength cleared"
+    },
+    {
+      "zh": "设置失败：{0}",
+      "en": "Update failed: {0}"
+    },
+    {
+      "zh": "排好了：{0} 人各 {1} 道",
+      "en": "Assigned: {1} problems for each of {0} teammates"
+    },
+    {
+      "zh": "排题失败：{0}",
+      "en": "Problem assignment failed: {0}"
+    },
+    {
+      "zh": "{0} 。缺的平台会让知识画像只反映剩下的平台，分方向时会被算得偏弱——点队员卡片上的 「补抓平台数据」补上。",
+      "en": "{0}. Missing platforms make the skill profile reflect only the remaining platforms, so teammates may be rated too weak when assigning directions — click “Fetch platform data” on their member card to fill the gaps."
+    },
+    {
+      "zh": "缺 {0} 数据",
+      "en": "missing {0} data"
+    },
+    {
+      "zh": "正在读取 {0} 的数据，可能要十几秒…",
+      "en": "Loading {0}'s data; this may take about ten seconds…"
+    },
+    {
+      "zh": "{0} 已加入队伍",
+      "en": "{0} joined the team"
+    },
+    {
+      "zh": "加入失败：{0}",
+      "en": "Failed to add: {0}"
+    },
+    {
+      "zh": "正在补抓 {0} 的平台数据…",
+      "en": "Fetching platform data for {0}…"
+    },
+    {
+      "zh": "{0} 数据已更新",
+      "en": "{0}'s data updated"
+    },
+    {
+      "zh": "补抓失败：{0}",
+      "en": "Fetch failed: {0}"
+    },
+    {
+      "zh": "{0}（{1} 人）",
+      "en": "{0} ({1} members)"
+    },
+    {
+      "zh": "{0} 还在动",
+      "en": "{0} still active"
+    },
+    {
+      "zh": "没有{0}数据：{1}后可抓",
+      "en": "No {0} data: {1} to fetch it"
+    },
+    {
+      "zh": "{0} 通过 {1} 题",
+      "en": "{0}: {1} solved"
+    },
+    {
+      "zh": "QOJ：{0}（数据要登录，点开主页自己看）",
+      "en": "QOJ: {0} (login required for data; open the profile to view it yourself)"
+    },
+    {
+      "zh": "{0}主攻",
+      "en": "{0} primary"
+    },
+    {
+      "zh": "{0} {1} 题",
+      "en": "{0}: {1} problems"
+    },
+    {
+      "zh": "rating {0} 练习区间 {1}~{2}",
+      "en": "rating {0} · practice range {1}–{2}"
+    },
+    {
+      "zh": "主攻：{0}",
+      "en": "Primary: {0}"
+    },
+    {
+      "zh": "；没对上：{0}",
+      "en": "; unmatched: {0}"
+    },
+    {
+      "zh": "追加了 {0} 道{1}",
+      "en": "Appended {0} problems{1}"
+    },
+    {
+      "zh": "这些题已经在题单里了{0}",
+      "en": "These problems are already in the list{0}"
+    },
+    {
+      "zh": "存好了：{0} 道题{1}",
+      "en": "Saved: {0} problems{1}"
+    },
+    {
+      "zh": "已存成题单（{0} 道）",
+      "en": "Saved as a problem list ({0} problems)"
+    },
+    {
+      "zh": "记录失败：{0}",
+      "en": "Failed to save record: {0}"
+    },
+    {
+      "zh": "移除失败：{0}",
+      "en": "Failed to remove: {0}"
+    },
+    {
+      "zh": "## {0} · 还剩 {1} 题",
+      "en": "## {0} · {1} problems remaining"
+    },
+    {
+      "zh": "已复制没做完的 {0} 道题。",
+      "en": "Copied {0} unfinished problems."
+    },
+    {
+      "zh": "删除「{0}」？里面的题目会一起删掉，题库和训练计划不受影响。",
+      "en": "Delete “{0}”? The problems inside will be deleted too; the problem bank and training plans are unaffected."
+    },
+    {
+      "zh": "删除失败：{0}",
+      "en": "Delete failed: {0}"
+    },
+    {
+      "zh": "把 {0} 移出队伍？ 只移出这支队伍，他的训练数据不动。",
+      "en": "Remove {0} from the team? They will only be removed from this team; their training data will not be changed."
+    },
+    {
+      "zh": "题 · 难度 {0} · 候选池：Codeforces {1} 场、",
+      "en": "problems · Difficulty {0} · Pool: Codeforces {1} contests,"
+    },
+    {
+      "zh": "AtCoder {0} 场（最近 {1} 个月里你还没打过的）。",
+      "en": "AtCoder {0} contests (ones you have not participated in during the last {1} months)."
+    },
+    {
+      "zh": "## 拼好题 · {0} 题（难度 {1}）",
+      "en": "## Mashup · {0} problems (difficulty {1})"
+    },
+    {
+      "zh": "- {0}（{1} 题）",
+      "en": "- {0} ({1} problems)"
+    },
+    {
+      "zh": "拼好题 · {0} + {1} · {2} 题",
+      "en": "Mashup · {0} + {1} · {2} problems"
+    },
+    {
+      "zh": "已存进「我的题单」：{0} 道题",
+      "en": "Saved to “My lists”: {0} problems"
+    },
+    {
+      "zh": "存题单失败：{0}",
+      "en": "Failed to save list: {0}"
+    },
+    {
+      "zh": "已复制这一套（{0} 题）。",
+      "en": "Copied this set ({0} problems)."
+    },
+    {
+      "zh": "全部分类（{0}）",
+      "en": "All categories ({0})"
+    },
+    {
+      "zh": "已打完 {0} 题",
+      "en": "Finished all {0} problems"
+    },
+    {
+      "zh": "做过 {0}/{1}",
+      "en": "Solved {0}/{1}"
+    },
+    {
+      "zh": "共 {0} 场有题目的比赛，第 {1} / {2} 页。点题目块去原站做题，做过的是暗的。",
+      "en": "{0} contests with problems in total · Page {1} / {2}. Click a problem chip to solve it on the original site; solved ones are dimmed."
+    },
+    {
+      "zh": "比赛列表读取失败：{0}",
+      "en": "Failed to load contest list: {0}"
+    },
+    {
+      "zh": "在 {0} 场还有题没做的比赛里随机挑的。",
+      "en": "Randomly picked from {0} contests with unsolved problems."
+    },
+    {
+      "zh": "题库读取失败：{0}",
+      "en": "Failed to load problem bank: {0}"
+    },
+    {
+      "zh": "一共 {0} 道符合条件的题，第 {1} / {2} 页。点题名去原站做题。",
+      "en": "{0} matching problems in total · Page {1} / {2}. Click a problem name to solve it on the original site."
+    },
+    {
+      "zh": "试过 {0} 次",
+      "en": "Attempts: {0}"
+    },
+    {
+      "zh": "在 {0} 道符合条件的题里随机挑的{1}。",
+      "en": "Randomly picked from {0} matching problems{1}."
+    },
+    {
+      "zh": "按你现在的水平（{0}）挑的：{1}~{2} 分、还没做过的题，一共 {3} 道候选。",
+      "en": "Chosen for your current level ({0}): unsolved problems rated {1}–{2} pts, {3} candidates in total."
+    },
+    {
+      "zh": "已换成 {0}",
+      "en": "Swapped to {0}"
+    },
+    {
+      "zh": "赛程加载失败：{0}",
+      "en": "Failed to load contest calendar: {0}"
+    },
+    {
+      "zh": "抓取失败：{0}。点「刷新列表」重试。",
+      "en": "Fetch failed: {0}. Click “Refresh list” to try again."
+    },
+    {
+      "zh": "，列表更新于 {0}{1}",
+      "en": ", list updated at {0}{1}"
+    },
+    {
+      "zh": "共 {0} 场（QOJ {1} + CF {2}），搜到 {3} 场{4}。打 VP 前先把题目集开好：QOJ 进比赛页点题目，CF 直接开比赛链接。",
+      "en": "Total: {0} contests (QOJ {1} + CF {2}); {3} match your search{4}. Before playing a VP, open the problem set: on QOJ enter the contest page and click the problems; on CF open the contest link directly."
+    },
+    {
+      "zh": "有源没抓到：{0}。",
+      "en": "Some sources could not be fetched: {0}."
+    },
+    {
+      "zh": "还有 {0} 天",
+      "en": "in {0} days"
+    },
+    {
+      "zh": "{0} 天 · 共 {1} 题",
+      "en": "{0} days · {1} problems in total"
+    },
+    {
+      "zh": "{0} 天",
+      "en": "{0} days"
+    },
+    {
+      "zh": "{0} 天 · 每周 {1} 题",
+      "en": "{0} days · {1} problems per week"
+    },
+    {
+      "zh": "每周 {0} 题",
+      "en": "{0} problems per week"
+    },
+    {
+      "zh": "共 {0} 场，最近一场「{1}」{2}。",
+      "en": "{0} contests in total; the next one is “{1}” {2}."
+    },
+    {
+      "zh": "共 {0} 场，都已经结束了。",
+      "en": "{0} contests in total, all finished."
+    },
+    {
+      "zh": "目标 {0}",
+      "en": "Goal: {0}"
+    },
+    {
+      "zh": "生成于 {0}",
+      "en": "Generated {0}"
+    },
+    {
+      "zh": "按第一阶段设每周 {0} 题",
+      "en": "Set weekly volume to {0} problems for phase 1"
+    },
+    {
+      "zh": "目标：{0}",
+      "en": "Target: {0}"
+    },
+    {
+      "zh": "合练：{0}",
+      "en": "Team practice: {0}"
+    },
+    {
+      "zh": "已设为每周 {0} 题",
+      "en": "Weekly volume set to {0} problems"
+    },
+    {
+      "zh": "未来 {0} 天有 {1} 场：Codeforces {2} 场 · 洛谷 {3} 场 · AtCoder {4} 场 · 牛客 {5} 场 · 力扣 {6} 场（时间已换算成本机时区）。",
+      "en": "In the next {0} days there are {1} contests: Codeforces {2} · Luogu {3} · AtCoder {4} · Nowcoder {5} · LeetCode {6} (times converted to your local time zone)."
+    },
+    {
+      "zh": "未来 {0} 天还没有已公布的比赛。各平台一般提前几天放出赛程，过阵子再看看。",
+      "en": "No contests have been announced for the next {0} days. Platforms usually publish schedules a few days ahead; check again later."
+    },
+    {
+      "zh": "全部 {0}",
+      "en": "All {0}"
+    },
+    {
+      "zh": "洛谷 {0}",
+      "en": "Luogu {0}"
+    },
+    {
+      "zh": "牛客 {0}",
+      "en": "Nowcoder {0}"
+    },
+    {
+      "zh": "力扣 {0}",
+      "en": "LeetCode {0}"
+    },
+    {
+      "zh": "{0} · {1} 小时",
+      "en": "{0} · {1} hours"
+    },
+    {
+      "zh": "虚拟参赛加载失败：{0}",
+      "en": "Failed to load virtual contests: {0}"
+    },
+    {
+      "zh": "按你的目标 {0} 分和薄弱专题，从已结束的比赛里挑出这些场次。",
+      "en": "Selected from finished contests based on your target of {0} pts and weak topics."
+    },
+    {
+      "zh": "{0} · {1} 题 · 限时 {2} 小时",
+      "en": "{0} · {1} problems · {2}-hour limit"
+    },
+    {
+      "zh": "难度 {0}~{1}",
+      "en": "Difficulty {0}–{1}"
+    },
+    {
+      "zh": "{0} 题没做过",
+      "en": "{0} unsolved problems"
+    },
+    {
+      "zh": "最难题 {0} 分",
+      "en": "Hardest solved: {0} pts"
+    },
+    {
+      "zh": "另外 {0} 题没碰",
+      "en": "{0} more problems untouched"
+    },
+    {
+      "zh": "解出 · {0}",
+      "en": "Solved · {0}"
+    },
+    {
+      "zh": "赛后复盘 · {0}",
+      "en": "Post-contest review · {0}"
+    },
+    {
+      "zh": "{0} 开始，限时 {1} 小时",
+      "en": "Started {0} · {1}-hour time limit"
+    },
+    {
+      "zh": "活动记录加载失败：{0}",
+      "en": "Failed to load activity: {0}"
+    },
+    {
+      "zh": "{0}月",
+      "en": "Month {0}"
+    },
+    {
+      "zh": "这块图是最近一年（{0} 起）：通过 {1} 道题，分布在 {2} 天里，单日最多 {3} 题。",
+      "en": "This chart covers the last year (from {0}): {1} problems solved across {2} active days, with a maximum of {3} in a day."
+    },
+    {
+      "zh": "这块图是最近一年（{0} 起）：提交 {1} 次，覆盖 {2} 天，单日最多 {3} 次。",
+      "en": "This chart covers the last year (from {0}): {1} submissions across {2} active days, with a maximum of {3} in a day."
+    },
+    {
+      "zh": "每天{0}",
+      "en": "Daily: {0}"
+    },
+    {
+      "zh": "{0}色",
+      "en": "{0} color"
+    },
+    {
+      "zh": "{0}月{1}日 {2}",
+      "en": "{0}/{1} {2}"
+    },
+    {
+      "zh": "已配置：{0}{1}。今日题单里点「AI 题解」就能生成。",
+      "en": "Configured: {0}{1}. Click “AI solution” in today's problem list to generate."
+    },
+    {
+      "zh": "正在生成题解 {0}/{1}：{2}",
+      "en": "Generating solutions {0}/{1}: {2}"
+    },
+    {
+      "zh": "题解完成 {0} 道，{1} 道失败：{2}{3}",
+      "en": "Solutions completed: {0}; failed: {1}: {2}{3}"
+    },
+    {
+      "zh": "题解生成完成，共 {0} 道",
+      "en": "Solution generation complete: {0} in total"
+    },
+    {
+      "zh": "· 难度 {0}",
+      "en": "· Difficulty {0}"
+    },
+    {
+      "zh": "代码 · {0}",
+      "en": "Code · {0}"
+    },
+    {
+      "zh": "第 {0} 阶段",
+      "en": "Stage {0}"
+    },
+    {
+      "zh": "/{0} 题",
+      "en": "/{0} problems"
+    },
+    {
+      "zh": "，下一批在 {0}（{1} 题）",
+      "en": ", next batch on {0} ({1} problems)"
+    },
+    {
+      "zh": "今天休息{0}{1}。",
+      "en": "Rest day today{0}{1}."
+    },
+    {
+      "zh": "天（累计欠 {0} 题）",
+      "en": "days ({0} problems behind)"
+    },
+    {
+      "zh": "另外从补题队列排进来 {0} 道：{1}（在训练日程里勾选）",
+      "en": "Also {0} problems scheduled from the review queue: {1} (check them off in Schedule)"
+    },
+    {
+      "zh": "{0} 题 · {1}",
+      "en": "{0} problems · {1}"
+    },
+    {
+      "zh": "已经过去的那 {0} 天锁定了（哪天做哪几题不再变，重排只动今天以后）。",
+      "en": "The past {0} days are locked (which problems fall on each day no longer changes; rescheduling only affects today onward)."
+    },
+    {
+      "zh": "从 {0} 开始，到 {1} 做完 {2} 题；",
+      "en": "Starts {0}, ends {1}, with {2} problems in total;"
+    },
+    {
+      "zh": "今天安排 {0} 题。",
+      "en": "{0} problems scheduled for today."
+    },
+    {
+      "zh": "平均每个做题日 {0} 题，中间有 {1} 天不安排任务。",
+      "en": "Average {0} problems per active day, with {1} rest days along the way."
+    },
+    {
+      "zh": "{0} 年 {1} 月",
+      "en": "Month {1}, {0}"
+    },
+    {
+      "zh": "休息 · {0}",
+      "en": "Rest · {0}"
+    },
+    {
+      "zh": "安排 {0} 题{1}",
+      "en": "Scheduled: {0} problems{1}"
+    },
+    {
+      "zh": "等 {0} 题",
+      "en": "+{0} more problems"
+    },
+    {
+      "zh": "已从今天重排：清掉 {0} 天的排期记录、{1} 道自动收的待补题。",
+      "en": "Rescheduled from today: cleared schedule records for {0} days and {1} automatically collected make-up problems."
+    },
+    {
+      "zh": "日期钉子已清掉，但新计划没生成出来：{0}。修好后再点一次「重新生成计划」。",
+      "en": "Date pins were cleared, but the new plan could not be generated: {0}. Fix the issue and click “Regenerate plan” again."
+    },
+    {
+      "zh": "重排失败：{0}",
+      "en": "Reschedule failed: {0}"
+    },
+    {
+      "zh": "{0}月{1}日",
+      "en": "{0}/{1}"
+    },
+    {
+      "zh": "有新版本 v{0}",
+      "en": "New version v{0} available"
+    },
+    {
+      "zh": "已经是最新的 v{0}{1}{2}",
+      "en": "You're on the latest version, v{0}{1}{2}"
+    },
+    {
+      "zh": "当前 v{0}{1}",
+      "en": "Current: v{0}{1}"
+    },
+    {
+      "zh": "· {0} 发布",
+      "en": "· Released {0}"
+    },
+    {
+      "zh": "下载 {0}",
+      "en": "Download {0}"
+    },
+    {
+      "zh": "v{0} 不再弹提示。页脚那个小标签还在，点它随时能回来下载。",
+      "en": "You won't be prompted about v{0} again. The small badge in the footer remains; click it anytime to download."
+    },
+    {
+      "zh": "发现新版本 v{0}（现在是 v{1}）",
+      "en": "New version v{0} available (you have v{1})"
+    },
+    {
+      "zh": "检查更新失败：{0}",
+      "en": "Update check failed: {0}"
+    },
+    {
+      "zh": "分 · 还差 {0}",
+      "en": "pts · {0} to go"
+    },
+    {
+      "zh": "分 · 距 {0} 站还差 {1}",
+      "en": "pts · {1} to go to the {0} stop"
+    },
+    {
+      "zh": "已绑定 {0}/5 · 合计 {1} 道",
+      "en": "{0}/5 linked · {1} solved in total"
+    },
+    {
+      "zh": "{0} {1} 道 · {2}",
+      "en": "{0}: {1} problems · {2}"
+    },
+    {
+      "zh": "{0}/{1} 题",
+      "en": "{0}/{1} problems"
+    },
+    {
+      "zh": "{0} · {1} 题",
+      "en": "{0} · {1} problems"
+    },
+    {
+      "zh": "{0} 道",
+      "en": "{0} problems"
+    },
+    {
+      "zh": "{0} · 绑定的用户名",
+      "en": "{0} · linked username"
+    },
+    {
+      "zh": "{0} · ID {1} · 同步于 {2}",
+      "en": "{0} · ID {1} · synced {2}"
+    },
+    {
+      "zh": "难度 {0}",
+      "en": "Difficulty {0}"
+    },
+    {
+      "zh": "共 {0} 题，其中提高+/省选− 及以上 {1} 题，占 {2}%。",
+      "en": "Total: {0} problems; {1} are Intermediate+/Advanced− or above, accounting for {2}%."
+    },
+    {
+      "zh": "先填{0}用户 ID 再同步。",
+      "en": "Enter your {0} user ID before syncing."
+    },
+    {
+      "zh": "同步成功：已通过 {0} 题。",
+      "en": "Sync succeeded: {0} problems solved."
+    },
+    {
+      "zh": "—— 主页：https://qoj.ac/user/profile/{0}。QOJ 数据要登录，程序抓不了战绩，这张绑定只是个快捷入口。",
+      "en": "— Profile: https://qoj.ac/user/profile/{0}. QOJ data requires login, so the app cannot fetch stats; this link is just a shortcut."
+    },
+    {
+      "zh": "{0} {1} 题{2}",
+      "en": "{0}: {1} problems{2}"
+    },
+    {
+      "zh": "（{0} 页没抓到）",
+      "en": "({0} pages failed to fetch)"
+    },
+    {
+      "zh": "题库共 {0} 道，最近一次抓于 {1}。",
+      "en": "Problem catalog: {0} problems; last fetched {1}."
+    },
+    {
+      "zh": "各档：{0}。",
+      "en": "Tiers: {0}."
+    },
+    {
+      "zh": "正在按难度档抽页（{0} 档，每档 8 页），大约 {1} 个请求、{2} 分钟左右…",
+      "en": "Sampling pages by difficulty tier ({0} tiers, 8 pages each): about {1} requests and {2} minutes…"
+    },
+    {
+      "zh": "另外认出了 {0} 道你做过的题。",
+      "en": "Also recognized {0} problems you have solved."
+    },
+    {
+      "zh": "同步成功：题库 {0} 道题，这次写入 {1} 条提交记录，",
+      "en": "Sync succeeded: {0} catalog problems; wrote {1} submission records,"
+    },
+    {
+      "zh": "AtCoder 累计通过 {0} 道",
+      "en": "{0} AtCoder problems solved in total"
+    },
+    {
+      "zh": "；其中 {0} 道在本地题库里（只有这部分能排进计划）。",
+      "en": "; {0} of them are in the local catalog (only these can be scheduled)."
+    },
+    {
+      "zh": "当前份额：{0}（按题量算；AtCoder / 洛谷的题每天最多一道）。",
+      "en": "Current share: {0} (by problem count; at most one AtCoder and one Luogu problem per day)."
+    },
+    {
+      "zh": "洛谷题库已有 {0} 道题，勾上就会按份额进题单（每天最多一道）。",
+      "en": "The Luogu catalog already has {0} problems. Enable this option to include them by share (at most one per day)."
+    },
+    {
+      "zh": "已设为 {0} 分，正在重新生成计划…",
+      "en": "Set to {0} pts. Regenerating the plan…"
+    },
+    {
+      "zh": "已忽略低于 {0} 分的题（共 {1} 道）。",
+      "en": "Problems rated below {0} pts are ignored ({1} in total)."
+    },
+    {
+      "zh": "已设为 {0}%，正在重新生成计划…",
+      "en": "Set to {0}%. Regenerating the plan…"
+    },
+    {
+      "zh": "同一个标签最多占题单的 {0}%；填得越低，题目越杂。",
+      "en": "A single tag may take up to {0}% of the list; lower values give more variety."
+    },
+    {
+      "zh": "训练没跑完：{0}",
+      "en": "Training did not finish: {0}"
+    },
+    {
+      "zh": "还没有训练过模型，当前存了 {0} 条比赛样本。",
+      "en": "No model has been trained yet; {0} contest samples are stored."
+    },
+    {
+      "zh": "样本 {0} 条 · 来自 {1} 场比赛 ·",
+      "en": "Samples: {0} · From {1} contests ·"
+    },
+    {
+      "zh": "留出集 AUC {0}（基线 {1}）· {2}",
+      "en": "Holdout AUC {0} (baseline {1}) · {2}"
+    },
+    {
+      "zh": "已开始，采集 {0} 场比赛。",
+      "en": "Started. Collecting {0} contests."
+    },
+    {
+      "zh": "启动失败：{0}",
+      "en": "Failed to start: {0}"
+    },
+    {
+      "zh": "其他浏览器：{0}",
+      "en": "Other browser: {0}"
+    },
+    {
+      "zh": "现在用 {0} 打开题目、比赛等外部链接。（{1}）",
+      "en": "Opening external links such as problems and contests with {0}. ({1})"
+    },
+    {
+      "zh": "之前选的浏览器现在找不到了（{0}）。点链接时会先用系统默认浏览器，请重新选一个。",
+      "en": "The previously selected browser could not be found ({0}). Links will use the system default browser for now; please choose another."
+    },
+    {
+      "zh": "没能保存：{0}",
+      "en": "Could not save: {0}"
+    },
+    {
+      "zh": "以后外链用 {0} 打开",
+      "en": "Open external links with {0} from now on"
+    },
+    {
+      "zh": "没能打开文件选择框：{0}",
+      "en": "Could not open the file picker: {0}"
+    },
+    {
+      "zh": "{0} 年",
+      "en": "Year {0}"
+    },
+    {
+      "zh": "筛选后 {0} / {1} 题",
+      "en": "{0} / {1} problems after filtering"
+    },
+    {
+      "zh": "共 {0} 题",
+      "en": "{0} problems in total"
+    },
+    {
+      "zh": "# ACM 训练台题单 · 目标 {0} 分",
+      "en": "# ACM Training Hub problem list · Target {0} pts"
+    },
+    {
+      "zh": "已导出 {0} 道题",
+      "en": "Exported {0} problems"
+    },
+    {
+      "zh": "每天 {0} 提醒{1}。",
+      "en": "Daily reminder at {0}{1}."
+    },
+    {
+      "zh": "（上次提醒：{0}）",
+      "en": "(Last reminder: {0})"
+    },
+    {
+      "zh": "今天还有 {0} 题",
+      "en": "{0} problems still left today"
+    },
+    {
+      "zh": "已在 {0} 提醒你：今天还有 {1} 题",
+      "en": "Reminded you at {0}: {1} problems are still left today"
+    },
+    {
+      "zh": "到 {0} 了，今天还有 {1} 题（系统通知没弹出来，检查一下 Windows 的通知设置）",
+      "en": "It's {0}, and {1} problems are still left today (the system notification did not appear; check your Windows notification settings)"
+    },
+    {
+      "zh": "已设置每天 {0} 提醒",
+      "en": "Daily reminder set for {0}"
+    },
+    {
+      "zh": "已备份到 {0}（{1}，{2} KB）",
+      "en": "Backed up to {0} ({1}, {2} KB)"
+    },
+    {
+      "zh": "备份失败：{0}",
+      "en": "Backup failed: {0}"
+    },
+    {
+      "zh": "导出失败：{0}",
+      "en": "Export failed: {0}"
+    },
+    {
+      "zh": "导入完成：进度 {0} 条、屏蔽 {1} 条、虚拟赛 {2} 条、手感 {3} 条。刷新一下页面生效。",
+      "en": "Import complete: {0} progress entries, {1} blocked items, {2} virtual contests, {3} feedback entries. Refresh the page to apply."
+    },
+    {
+      "zh": "导入失败：{0}",
+      "en": "Import failed: {0}"
+    },
+    {
+      "zh": "有新版本 v{0}，下面可以直接下载。",
+      "en": "New version v{0} is available; download it below."
+    },
+    {
+      "zh": "【今天要做的题】{0}",
+      "en": "Today's problems · {0}"
+    },
+    {
+      "zh": "{0}. {1} {2}（{3} 分）{4}",
+      "en": "{0}. {1} {2} ({3} pts) {4}"
+    },
+    {
+      "zh": "已复制今天的 {0} 道题。",
+      "en": "Copied today's {0} problems."
+    },
+    {
+      "zh": "已记下：{0}",
+      "en": "Saved: {0}"
+    },
+    {
+      "zh": "最近 20 题平均 {0} 分，一次过 {1}%",
+      "en": "Last 20 problems: average {0} pts, {1}% solved on the first try"
+    },
+    {
+      "zh": "比上一轮高 {0} 分",
+      "en": "{0} pts higher than the previous round"
+    },
+    {
+      "zh": "比上一轮低 {0} 分",
+      "en": "{0} pts lower than the previous round"
+    },
+    {
+      "zh": "主要练了 {0}",
+      "en": "Mainly practiced {0}"
+    },
+    {
+      "zh": "· 跨度 {0}",
+      "en": "· Range {0}"
+    },
+    {
+      "zh": "{0} 题 · {1} 分{2} · 已完成 {3}/{4}",
+      "en": "{0} problems · {1} pts{2} · Completed {3}/{4}"
+    },
+    {
+      "zh": "计划定下时 {0} 分 → {1} 分（{2}）。按每周 {3} 题估算，全程约 {4} 题、{5} 周，分 {6} 个阶段推进。",
+      "en": "At plan creation: {0} pts → {1} pts ({2}). At {3} problems per week, the plan totals about {4} problems over {5} weeks in {6} stages."
+    },
+    {
+      "zh": "计划定下时 {0} 分 → {1} 分（{2}）。按每周 {3} 题估算，全程约 {4} 题、{5} 周，分 {6} 个阶段推进。已完成 {7}/{8} 题。",
+      "en": "At plan creation: {0} pts → {1} pts ({2}). At {3} problems per week, the plan totals about {4} problems over {5} weeks in {6} stages. {7}/{8} problems completed."
+    },
+    {
+      "zh": "计划定下时 {0} 分 → {1} 分（{2}）。按每周 {3} 题估算，全程约 {4} 题、{5} 周，分 {6} 个阶段推进。你现在的分数是 {7} 分（{8}{9}）。计划不会自己变——想按现在的分数重挑一批，点右上角「重新生成计划」。",
+      "en": "At plan creation: {0} pts → {1} pts ({2}). At {3} problems per week, the plan totals about {4} problems over {5} weeks in {6} stages. Your current rating is {7} pts ({8}{9}). The plan does not change on its own — to repick a set for your current rating, click “Regenerate plan” in the top-right corner."
+    },
+    {
+      "zh": "计划定下时 {0} 分 → {1} 分（{2}）。按每周 {3} 题估算，全程约 {4} 题、{5} 周，分 {6} 个阶段推进。你现在的分数是 {7} 分（{8}{9}）。计划不会自己变——想按现在的分数重挑一批，点右上角「重新生成计划」。已完成 {10}/{11} 题。",
+      "en": "At plan creation: {0} pts → {1} pts ({2}). At {3} problems per week, the plan totals about {4} problems over {5} weeks in {6} stages. Your current rating is {7} pts ({8}{9}). The plan does not change on its own — to repick a set for your current rating, click “Regenerate plan” in the top-right corner. {10}/{11} problems completed."
+    },
+    {
+      "zh": "当前 {0} 分 → 目标 {1} 分（{2}）。按每周 {3} 题估算，全程约 {4} 题、{5} 周，分 {6} 个阶段推进。",
+      "en": "Current: {0} pts → Target: {1} pts ({2}). At {3} problems per week, the plan totals about {4} problems over {5} weeks in {6} stages."
+    },
+    {
+      "zh": "当前 {0} 分 → 目标 {1} 分（{2}）。按每周 {3} 题估算，全程约 {4} 题、{5} 周，分 {6} 个阶段推进。已完成 {7}/{8} 题。",
+      "en": "Current: {0} pts → Target: {1} pts ({2}). At {3} problems per week, the plan totals about {4} problems over {5} weeks in {6} stages. {7}/{8} problems completed."
+    },
+    {
+      "zh": "当前 {0} 分 → 目标 {1} 分（{2}）。按每周 {3} 题估算，全程约 {4} 题、{5} 周，分 {6} 个阶段推进。你现在的分数是 {7} 分（{8}{9}）。计划不会自己变——想按现在的分数重挑一批，点右上角「重新生成计划」。",
+      "en": "Current: {0} pts → Target: {1} pts ({2}). At {3} problems per week, the plan totals about {4} problems over {5} weeks in {6} stages. Your current rating is {7} pts ({8}{9}). The plan does not change on its own — to repick a set for your current rating, click “Regenerate plan” in the top-right corner."
+    },
+    {
+      "zh": "当前 {0} 分 → 目标 {1} 分（{2}）。按每周 {3} 题估算，全程约 {4} 题、{5} 周，分 {6} 个阶段推进。你现在的分数是 {7} 分（{8}{9}）。计划不会自己变——想按现在的分数重挑一批，点右上角「重新生成计划」。已完成 {10}/{11} 题。",
+      "en": "Current: {0} pts → Target: {1} pts ({2}). At {3} problems per week, the plan totals about {4} problems over {5} weeks in {6} stages. Your current rating is {7} pts ({8}{9}). The plan does not change on its own — to repick a set for your current rating, click “Regenerate plan” in the top-right corner. {10}/{11} problems completed."
+    },
+    {
+      "zh": "{0}（{1} 分，通过 {2} 题） 对比 {3}（{4} 分，通过 {5} 题）。两人都做过的题 {6} 道，下面列最近 20 道。",
+      "en": "{0} ({1} pts, {2} problems solved) vs. {3} ({4} pts, {5} problems solved). Shared solved problems: {6}. The 20 most recent are listed below."
+    },
+    {
+      "zh": "一共通过 {0} 道题，下面是最近的 {1} 道（按通过时间从近到远）。另有 {2} 道题在题库里查不到（没有难度标签），已隐藏。",
+      "en": "{0} problems solved in total; showing the latest {1}, most recently solved first. {2} problems could not be found in the problem bank (no difficulty tags) and are hidden."
+    },
+    {
+      "zh": "从 {0} 开始，到 {1} 做完 {2} 题；今天安排 {3} 题。平均每个做题日 {4} 题，中间有 {5} 天不安排任务。",
+      "en": "Starts {0}, ends {1}, with {2} problems in total; {3} problems scheduled for today. Average {4} problems per active day, with {5} rest days along the way."
+    },
+    {
+      "zh": "从 {0} 开始，到 {1} 做完 {2} 题；今天安排 {3} 题。平均每个做题日 {4} 题，中间有 {5} 天不安排任务。已经过去的那 {6} 天锁定了（哪天做哪几题不再变，重排只动今天以后）。",
+      "en": "Starts {0}, ends {1}, with {2} problems in total; {3} problems scheduled for today. Average {4} problems per active day, with {5} rest days along the way. The past {6} days are locked (which problems fall on each day no longer changes; rescheduling only affects today onward)."
+    },
+    {
+      "zh": "同步成功：题库 {0} 道题，这次写入 {1} 条提交记录，AtCoder 累计通过 {2} 道；其中 {3} 道在本地题库里（只有这部分能排进计划）。",
+      "en": "Sync succeeded: {0} catalog problems; wrote {1} submission records, {2} AtCoder problems solved in total ; {3} of them are in the local catalog (only these can be scheduled)."
+    },
+    {
+      "zh": "同步成功：题库 {0} 道题，这次写入 {1} 条提交记录，AtCoder 累计通过 {2} 道。",
+      "en": "Sync succeeded: {0} catalog problems; wrote {1} submission records, {2} AtCoder problems solved in total."
+    },
+    {
+      "zh": "样本 {0} 条 · 来自 {1} 场比赛 · 留出集 AUC {2}（基线 {3}）· {4}",
+      "en": "Samples: {0} · From {1} contests · Holdout AUC {2} (baseline {3}) · {4}"
+    }
+  ]
+}

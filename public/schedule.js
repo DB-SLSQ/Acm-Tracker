@@ -3,7 +3,12 @@
 // 输入是训练计划里那串有序题目，输出是「哪天做哪几题」。
 // 纯计算，不碰 DOM，方便单独测试。
 
-export const WEEKDAY_LABELS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+// 纯函数模块可能在 Node 里直接测试（没有 document），默认保持中文。
+const EN = typeof document !== 'undefined'
+  && !/^zh(?:[-_]|$)/i.test(document.documentElement.lang || 'zh');
+export const WEEKDAY_LABELS = EN
+  ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+  : ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
 
 /** 本地日期 → 'YYYY-MM-DD'。不能用 toISOString，那会按 UTC 算，跨时区会错一天。 */
 export function dateKey(date) {

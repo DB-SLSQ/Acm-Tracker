@@ -3,6 +3,7 @@
 import { app, BrowserWindow, Menu, shell } from 'electron';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { resolveLocale } from '../lib/locale.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = join(HERE, '..');
@@ -19,10 +20,12 @@ const { startServer } = await import('../server.js');
 
 let mainWindow = null;
 let serverUrl = null;
+let uiLocale = 'en';
+const ui = (zh, en) => (uiLocale === 'zh' ? zh : en);
 
 async function createWindow() {
   if (!serverUrl) {
-    const { url } = await startServer({ port: 0, quiet: true });
+    const { url } = await startServer({ port: 0, quiet: true, locale: uiLocale });
     serverUrl = url;
     console.log('[desktop] 内置服务已启动:', url);
   }
@@ -32,7 +35,7 @@ async function createWindow() {
     height: 900,
     minWidth: 900,
     minHeight: 620,
-    title: 'ACM 训练台',
+    title: ui('ACM 训练台', 'ACM Trainer'),
     icon: app.isPackaged ? undefined : DEV_ICON,
     backgroundColor: '#0f1115',
     autoHideMenuBar: true,
@@ -68,18 +71,18 @@ async function createWindow() {
 function buildMenu() {
   Menu.setApplicationMenu(
     Menu.buildFromTemplate([
-      { label: '文件', submenu: [{ role: 'quit', label: '退出' }] },
+      { label: ui('文件', 'File'), submenu: [{ role: 'quit', label: ui('退出', 'Quit') }] },
       {
-        label: '视图',
+        label: ui('视图', 'View'),
         submenu: [
-          { role: 'reload', label: '重新加载' },
-          { role: 'forceReload', label: '强制重新加载' },
+          { role: 'reload', label: ui('重新加载', 'Reload') },
+          { role: 'forceReload', label: ui('强制重新加载', 'Force Reload') },
           { type: 'separator' },
-          { role: 'resetZoom', label: '恢复缩放' },
-          { role: 'zoomIn', label: '放大' },
-          { role: 'zoomOut', label: '缩小' },
+          { role: 'resetZoom', label: ui('恢复缩放', 'Actual Size') },
+          { role: 'zoomIn', label: ui('放大', 'Zoom In') },
+          { role: 'zoomOut', label: ui('缩小', 'Zoom Out') },
           { type: 'separator' },
-          { role: 'toggleDevTools', label: '开发者工具' },
+          { role: 'toggleDevTools', label: ui('开发者工具', 'Developer Tools') },
         ],
       },
     ]),
@@ -88,6 +91,7 @@ function buildMenu() {
 
 app.whenReady().then(async () => {
   try {
+    uiLocale = resolveLocale({ systemLocale: app.getLocale() });
     buildMenu();
     await createWindow();
     app.on('activate', () => {

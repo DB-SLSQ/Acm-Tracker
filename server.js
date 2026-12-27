@@ -53,6 +53,8 @@ import {
   fetchCatalog as fetchLuoguCatalog,
 } from './lib/luogu.js';
 import * as modelModule from './lib/model.js';
+import { localeFromTag, resolveLocale } from './lib/locale.js';
+import { localizeHtml, localizePayload, translateMessage } from './lib/i18n.js';
 
 // 同一个账号多久之内不重复抓取（毫秒）。手动同步也走这个限制，防止连点。
 const SYNC_COOLDOWN_MS = 20_000;
@@ -130,7 +132,7 @@ const MIME = new Map([
 ]);
 
 function sendJson(res, statusCode, body) {
-  const payload = JSON.stringify(body);
+  const payload = JSON.stringify(localizePayload(body, res.acmLocale));
   res.writeHead(statusCode, {
     'Content-Type': 'application/json; charset=utf-8',
     'Cache-Control': 'no-store',
@@ -139,7 +141,7 @@ function sendJson(res, statusCode, body) {
 }
 
 function sendError(res, statusCode, message) {
-  sendJson(res, statusCode, { error: message });
+  sendJson(res, statusCode, { error: translateMessage(message, res.acmLocale) });
 }
 
 async function readJsonBody(req, limit = 1_000_000) {
@@ -4567,18 +4569,25 @@ async function serveStatic(res, pathname) {
   }
 
   try {
-    const data = await readFile(target);
+    let data = await readFile(target);
+    if (res.acmLocale === 'en' && target === normalize(join(PUBLIC_DIR, 'index.html'))) {
+      data = Buffer.from(localizeHtml(data.toString('utf8'), res.acmLocale), 'utf8');
+    }
     res.writeHead(200, {
       'Content-Type': MIME.get(extname(target)) ?? 'application/octet-stream',
       'Cache-Control': 'no-cache',
     });
     res.end(data);
   } catch {
-    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }).end('页面不存在');
+    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }).end(
+      res.acmLocale === 'en' ? 'Page not found' : '页面不存在',
+    );
   }
 }
 
-const requestHandler = (req, res) => {
+const requestHandler = (req, res, locale = resolveLocale()) => {
+  req.acmLocale = locale;
+  res.acmLocale = locale;
   const url = new URL(req.url, `http://${req.headers.host ?? 'localhost'}`);
   route(req, res, url).catch((error) => {
     console.error('[server]', error);
@@ -4590,8 +4599,14 @@ const requestHandler = (req, res) => {
  * 启动服务。桌面程序传 port: 0 让系统分配空闲端口，避免和别的程序撞车。
  * 返回 { server, port, url }。
  */
-export function startServer({ port = DEFAULT_PORT, host = DEFAULT_HOST, quiet = false } = {}) {
-  const server = createServer(requestHandler);
+export function startServer({
+  port = DEFAULT_PORT,
+  host = DEFAULT_HOST,
+  quiet = false,
+  locale,
+} = {}) {
+  const activeLocale = locale ? localeFromTag(locale) : resolveLocale();
+  const server = createServer((req, res) => requestHandler(req, res, activeLocale));
 
   return new Promise((resolve, reject) => {
     server.once('error', reject);
@@ -4600,9 +4615,15 @@ export function startServer({ port = DEFAULT_PORT, host = DEFAULT_HOST, quiet = 
       const url = `http://${host}:${actualPort}`;
       if (!quiet) {
         console.log('');
-        console.log('  ACM 训练台已启动');
-        console.log(`  在浏览器里打开：${url}`);
-        console.log('  按 Ctrl+C 停止');
+        if (activeLocale === 'zh') {
+          console.log('  ACM 训练台已启动');
+          console.log(`  在浏览器里打开：${url}`);
+          console.log('  按 Ctrl+C 停止');
+        } else {
+          console.log('  ACM Trainer is running');
+          console.log(`  Open in your browser: ${url}`);
+          console.log('  Press Ctrl+C to stop');
+        }
         console.log('');
       }
       resolve({ server, port: actualPort, url });

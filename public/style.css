@@ -1358,6 +1358,14 @@ input[type="number"]:focus {
   font-size: 11px;
 }
 
+html[lang="en"] .qq-badge {
+  width: auto;
+  min-width: 18px;
+  padding: 0 4px;
+  border-radius: 999px;
+  font-size: 10px;
+}
+
 .qq-pill:hover .qq-badge {
   background: rgba(255, 255, 255, 0.28);
 }
@@ -1468,6 +1476,19 @@ input[type="number"]:focus {
   font-size: 12px;
   font-weight: 400;
   color: var(--accent-text);
+}
+
+/* 这几处是 CSS 伪元素文案，不在 DOM 里，前端翻译器扫不到，需要单独跟随页面语言。 */
+html[lang='en'] .panel-toggle::after {
+  content: '▾ Collapse';
+}
+
+html[lang='en'] .panel.collapsed .panel-toggle::after {
+  content: '▸ Expand';
+}
+
+html[lang='en'] .panel.collapsed .panel-head h2::after {
+  content: 'Click to expand';
 }
 
 .subnav-spacer {
@@ -3863,6 +3884,20 @@ body.compact .panel-head h2 {
   max-width: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+/* 英文标签比中文长一倍：默认导轨略放宽，并允许折成两行。
+   132px 下强行换行会多出第三行，把「设置」挤出首屏，所以不能只改换行规则。 */
+html[lang='en'] .sidebar {
+  width: max(var(--side-w, 132px), 184px);
+}
+
+html[lang='en'] .side-item .lbl {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  line-height: 1.15;
+  text-wrap: balance;
 }
 
 .side-item.active .ico {

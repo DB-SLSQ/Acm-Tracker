@@ -1,3 +1,4 @@
+import { intlLocale, isEnglish, translate, ui } from './i18n.js';
 import {
   buildSchedule,
   dateKey,
@@ -406,7 +407,7 @@ function formatClock(totalSeconds) {
 }
 
 function formatLocalDate(epochSeconds) {
-  return new Date(epochSeconds * 1000).toLocaleDateString('zh-CN', {
+  return new Date(epochSeconds * 1000).toLocaleDateString(intlLocale, {
     month: 'numeric',
     day: 'numeric',
     weekday: 'short',
@@ -414,7 +415,7 @@ function formatLocalDate(epochSeconds) {
 }
 
 function formatLocalTime(epochSeconds) {
-  return new Date(epochSeconds * 1000).toLocaleTimeString('zh-CN', {
+  return new Date(epochSeconds * 1000).toLocaleTimeString(intlLocale, {
     hour: '2-digit',
     minute: '2-digit',
   });
@@ -588,7 +589,7 @@ async function loadUser(force = false) {
     renderTopbar();
     renderPlatformBand();
     renderOjPie();
-    $('overview-handle').textContent = `${user.displayHandle} · 数据更新于 ${new Date(user.updatedAt).toLocaleString('zh-CN')}`;
+    $('overview-handle').textContent = `${user.displayHandle} · 数据更新于 ${new Date(user.updatedAt).toLocaleString(intlLocale)}`;
 
     // 目标分数只在用户从没设过的时候才给建议值，
     // 否则每次加载账号都会把用户自己定的目标覆盖掉。
@@ -765,9 +766,14 @@ function renderPlan(plan) {
       const blindCount = stage.focusTags.filter((item) => item.kind === 'untouched').length;
       const focusLine = state.hideTags
         ? `<div class="focus-tags">
-             <span class="stage-meta">这份计划覆盖 ${stage.axisPlan?.length ?? 0} 个算法方向${
-               blindCount ? `，其中 ${blindCount} 个你还没碰过` : ''
-             }。标签已隐藏，自己判断怎么做。</span>
+             <span class="stage-meta">${ui(
+               `这份计划覆盖 ${stage.axisPlan?.length ?? 0} 个算法方向${
+                 blindCount ? `，其中 ${blindCount} 个你还没碰过` : ''
+               }。标签已隐藏，自己判断怎么做。`,
+               `This plan covers ${stage.axisPlan?.length ?? 0} algorithm topics${
+                 blindCount ? `, ${blindCount} of which are new to you` : ''
+               }. Tags are hidden, so use your own judgment.`,
+             )}</span>
            </div>`
         : `<div class="focus-tags">
              <span class="stage-meta">重点补强：</span>
@@ -792,13 +798,23 @@ function renderPlan(plan) {
         <div class="stage">
           <div class="stage-head">
             <div>
-              <div class="stage-title">${stage.label} · 练 ${stage.band[0]} ~ ${stage.band[1]} 分</div>
-              <div class="stage-meta">约 ${stage.count} 题 / ${stage.weeks} 周 · 该区间还有 ${stage.unsolvedSupply} 道你没做过的题${
-                visible.length !== stage.problems.length ? ` · 筛选后显示 ${visible.length} 题` : ''
-              }</div>
+              <div class="stage-title">${ui(
+                `${stage.label} · 练 ${stage.band[0]} ~ ${stage.band[1]} 分`,
+                `${translate(stage.label)} · Practice ${stage.band[0]}–${stage.band[1]} pts`,
+              )}</div>
+              <div class="stage-meta">${ui(
+                `约 ${stage.count} 题 / ${stage.weeks} 周 · 该区间还有 ${stage.unsolvedSupply} 道你没做过的题${
+                  visible.length !== stage.problems.length ? ` · 筛选后显示 ${visible.length} 题` : ''
+                }`,
+                `About ${stage.count} problems over ${stage.weeks} weeks · ${stage.unsolvedSupply} unsolved problems remain in this range${
+                  visible.length !== stage.problems.length
+                    ? ` · Showing ${visible.length} of ${stage.problems.length} after filtering`
+                    : ''
+                }`,
+              )}</div>
               ${axisLine}
             </div>
-            <div class="stage-meta">目标水平 ${stage.targetRating}</div>
+            <div class="stage-meta">${ui(`目标水平 ${stage.targetRating}`, `Target rating ${stage.targetRating}`)}</div>
           </div>
           <div class="stage-body">
             ${focusLine}
@@ -1100,7 +1116,7 @@ function renderBlockedList() {
   box.innerHTML = state.blocked
     .map(
       (item) => `<div class="record-row">
-        <span class="record-time">${new Date(item.createdAt).toLocaleDateString('zh-CN')}</span>
+        <span class="record-time">${new Date(item.createdAt).toLocaleDateString(intlLocale)}</span>
         <span class="record-name">
           <span class="record-code">${problemCodeText(item)}</span>
           <a href="${problemHref(item)}"
@@ -1266,10 +1282,10 @@ function renderCompare() {
         }" target="_blank" rel="noreferrer">${escapeHtml(row.name)}</a></td>
         <td style="width:70px">${ratingBadge(row.rating)}</td>
         <td style="width:110px" class="problem-tags">${
-          row.baseAt ? new Date(row.baseAt * 1000).toLocaleDateString('zh-CN') : '—'
+          row.baseAt ? new Date(row.baseAt * 1000).toLocaleDateString(intlLocale) : '—'
         }</td>
         <td style="width:110px" class="problem-tags">${
-          row.otherAt ? new Date(row.otherAt * 1000).toLocaleDateString('zh-CN') : '—'
+          row.otherAt ? new Date(row.otherAt * 1000).toLocaleDateString(intlLocale) : '—'
         }</td>
         <td style="width:110px" class="problem-tags">${row.first === 'base' ? '我先' : '对方先'}</td>
       </tr>`,
@@ -1371,6 +1387,7 @@ function renderGrowth() {
   // 对比账号的每周题量画成一条细线，叠在同一张图上
   let compareLine = '';
   let compareNote = '';
+  let compareNoteEn = '';
   if (otherWeeks?.length) {
     const points = otherWeeks
       .map((row, index) => {
@@ -1381,11 +1398,15 @@ function renderGrowth() {
       .join(' ');
     compareLine = `<polyline points="${points}" fill="none" stroke="var(--warn, #d9a441)" stroke-width="2" stroke-dasharray="5 3" />`;
     compareNote = `，虚线是 ${escapeHtml(state.compare.other.display)} 的每周题量`;
+    compareNoteEn = `; the dashed line shows ${escapeHtml(state.compare.other.display)}'s weekly volume`;
   }
 
   $('growth-chart').innerHTML = `
     <svg viewBox="0 0 ${width} ${height}" preserveAspectRatio="none">${bars}${compareLine}${markers}</svg>
-    <p class="subtle">柱子是一周做通过的题数（颜色按当周平均难度），上面的小圆点是比赛，写着这场涨跌多少分${compareNote}。</p>
+    <p class="subtle">${ui(
+      `柱子是一周做通过的题数（颜色按当周平均难度），上面的小圆点是比赛，写着这场涨跌多少分${compareNote}。`,
+      `Bars show the number of problems solved in a week, colored by that week's average difficulty. Dots above mark rated contests and show the rating change${compareNoteEn}.`,
+    )}</p>
     <div class="reco-actions"><button type="button" class="btn small" id="export-growth">导出图片（SVG）</button></div>`;
   $('export-growth')?.addEventListener('click', exportChartSvg);
   if (data.conclusion) {
@@ -1401,7 +1422,7 @@ function renderGrowth() {
         (contest) => `<tr>
           <td class="gc-name"><a class="problem-name" href="https://codeforces.com/contest/${contest.contestId}"
                  target="_blank" rel="noreferrer">${escapeHtml(contest.name || String(contest.contestId))}</a></td>
-          <td class="problem-tags gc-date">${new Date(contest.at * 1000).toLocaleDateString('zh-CN')}</td>
+          <td class="problem-tags gc-date">${new Date(contest.at * 1000).toLocaleDateString(intlLocale)}</td>
           <td class="${signedClass(contest.delta)}">${
             contest.delta == null ? '—' : `${contest.delta > 0 ? '+' : ''}${contest.delta}`
           }</td>
@@ -1612,8 +1633,8 @@ function makeupRow(item) {
     ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.title)}</a>`
     : escapeHtml(item.title);
   const meta = [
-    item.origin === 'auto' ? '日程收进' : null,
-    item.planDate ? `原定 ${formatMonthDay(item.planDate)}` : null,
+    item.origin === 'auto' ? ui('日程收进', 'Added from schedule') : null,
+    item.planDate ? ui(`原定 ${formatMonthDay(item.planDate)}`, `Originally scheduled for ${formatMonthDay(item.planDate)}`) : null,
     item.note ? escapeHtml(item.note) : null,
   ]
     .filter(Boolean)
@@ -1876,7 +1897,7 @@ function renderSolved() {
     .map(
       (item) => `<div class="record-row">
         <span class="record-time">${
-          item.firstAcAt ? new Date(item.firstAcAt * 1000).toLocaleDateString('zh-CN') : '—'
+          item.firstAcAt ? new Date(item.firstAcAt * 1000).toLocaleDateString(intlLocale) : '—'
         }</span>
         <span class="record-name">
           <span class="record-code">${problemCodeText(item)}</span>
@@ -2935,13 +2956,25 @@ function renderMashup() {
   if (!data) return;
   const range = data.ratingRange ? `${data.ratingRange[0]} ~ ${data.ratingRange[1]}` : '难度待定';
   const notes = [];
-  if (data.fellBack?.cf) notes.push('Codeforces 那边你选的那类最近没有没打过的场，这轮换成了别的类别');
-  if (data.fellBack?.atcoder) notes.push('AtCoder 同理，这轮换成了别的类别');
+  const notesEn = [];
+  if (data.fellBack?.cf) {
+    notes.push('Codeforces 那边你选的那类最近没有没打过的场，这轮换成了别的类别');
+    notesEn.push('No unplayed Codeforces contests matched that category, so another category was used this round');
+  }
+  if (data.fellBack?.atcoder) {
+    notes.push('AtCoder 同理，这轮换成了别的类别');
+    notesEn.push('Likewise, AtCoder had none in that category, so another category was used this round');
+  }
 
   $('mashup-summary').innerHTML =
-    `合计 <b>${data.total}</b> 题 · 难度 ${range} · 候选池：Codeforces ${data.pool.cf} 场、` +
-    `AtCoder ${data.pool.atcoder} 场（最近 ${data.months} 个月里你还没打过的）。` +
-    (notes.length ? `<br><span class="subtle">${notes.join('；')}。</span>` : '');
+    ui(
+      `合计 <b>${data.total}</b> 题 · 难度 ${range} · 候选池：Codeforces ${data.pool.cf} 场、` +
+        `AtCoder ${data.pool.atcoder} 场（最近 ${data.months} 个月里你还没打过的）。` +
+        (notes.length ? `<br><span class="subtle">${notes.join('；')}。</span>` : ''),
+      `<b>${data.total}</b> problems · Difficulty ${data.ratingRange ? range : 'TBD'} · Pool: Codeforces ${data.pool.cf} contests, ` +
+        `AtCoder ${data.pool.atcoder} contests (not yet played in the last ${data.months} months).` +
+        (notesEn.length ? `<br><span class="subtle">${notesEn.join('; ')}.</span>` : ''),
+    );
 
   const contests = [data.cf, data.atcoder].filter(Boolean).map(contestCard).join('');
   const rows = data.problems
@@ -3165,7 +3198,7 @@ function fillBankTags() {
   if (!select || select.options.length) return;
   const options = Object.entries(TAG_ZH)
     .map(([value, label]) => ({ value, label }))
-    .sort((a, b) => a.label.localeCompare(b.label, 'zh-CN'));
+    .sort((a, b) => a.label.localeCompare(b.label, intlLocale));
   select.innerHTML =
     '<option value="">全部标签</option>' +
     options
@@ -3648,14 +3681,20 @@ function renderVp() {
   const items = (state.vp.items ?? []).filter(
     (item) => !query || item.name.toLowerCase().includes(query),
   );
+  const updatedAt = state.vp.fetchedAt ? new Date(state.vp.fetchedAt).toLocaleString(intlLocale) : '';
   const when = state.vp.fetchedAt
-    ? `，列表更新于 ${new Date(state.vp.fetchedAt).toLocaleString('zh-CN')}${state.vp.cached ? '（缓存）' : ''}`
+    ? `，列表更新于 ${updatedAt}${state.vp.cached ? '（缓存）' : ''}`
     : '';
   const allQoj = (state.vp.items ?? []).filter((x) => x.platform === 'qoj').length;
   const allCf = (state.vp.items ?? []).length - allQoj;
   $('vp-summary').textContent = state.vp.items?.length
-    ? `共 ${state.vp.items.length} 场（QOJ ${allQoj} + CF ${allCf}），搜到 ${items.length} 场${when}。打 VP 前先把题目集开好：QOJ 进比赛页点题目，CF 直接开比赛链接。`
-    : '没抓到任何比赛。';
+    ? ui(
+        `共 ${state.vp.items.length} 场（QOJ ${allQoj} + CF ${allCf}），搜到 ${items.length} 场${when}。打 VP 前先把题目集开好：QOJ 进比赛页点题目，CF 直接开比赛链接。`,
+        `Total: ${state.vp.items.length} contests (QOJ ${allQoj} + CF ${allCf}); ${items.length} match your search${
+          state.vp.fetchedAt ? `, list updated ${updatedAt}${state.vp.cached ? ' (cached)' : ''}` : ''
+        }. Before playing a VP, open the problem set: on QOJ enter the contest page and click the problems; on CF open the contest link directly.`,
+      )
+    : ui('没抓到任何比赛。', 'No contests were found.');
 
   if (state.vp.errors && Object.keys(state.vp.errors).length) {
     const bad = Object.entries(state.vp.errors)
@@ -3848,7 +3887,7 @@ function renderPrepPlan() {
     return;
   }
   const when = plan.generatedAt
-    ? new Date(plan.generatedAt).toLocaleString('zh-CN', { hour12: false })
+    ? new Date(plan.generatedAt).toLocaleString(intlLocale, { hour12: false })
     : '';
   const dates = (state.prep.contests ?? []).map((c) => c.date);
   const stale =
@@ -4221,7 +4260,7 @@ function renderReview(review) {
   return `
     <div class="panel-head sub">
       <h2>赛后复盘 · ${review.contestName}</h2>
-      <p>${new Date(review.startedAt).toLocaleString('zh-CN')} 开始，限时 ${(review.durationSeconds / 3600).toFixed(1)} 小时</p>
+      <p>${new Date(review.startedAt).toLocaleString(intlLocale)} 开始，限时 ${(review.durationSeconds / 3600).toFixed(1)} 小时</p>
     </div>
     <div class="review-grid">
       ${stats
@@ -4251,7 +4290,7 @@ function renderHistory(history) {
         (session) => `
       <div class="history-row">
         <span>
-          ${new Date(session.startedAt).toLocaleDateString('zh-CN')} · ${session.contestName}
+          ${new Date(session.startedAt).toLocaleDateString(intlLocale)} · ${session.contestName}
           ${session.status === 'running' ? ' <span class="tag-pill">进行中</span>' : ''}
         </span>
         <span>
@@ -4474,6 +4513,9 @@ function escapeHtml(text) {
 
 function formatMonthDay(key) {
   const date = parseDateKey(key);
+  if (isEnglish) {
+    return date.toLocaleDateString(intlLocale, { month: 'short', day: 'numeric', weekday: 'short' });
+  }
   return `${date.getMonth() + 1}月${date.getDate()}日 ${WEEKDAY_LABELS[date.getDay()]}`;
 }
 
@@ -5037,8 +5079,12 @@ function renderSchedule() {
 
 function renderMonthCalendar() {
   const { year, month } = state.calCursor;
-  $('cal-title').textContent = `${year} 年 ${month + 1} 月`;
-  $('cal-weekdays').innerHTML = WEEKDAY_LABELS.map((label) => `<span>${label.slice(1)}</span>`).join('');
+  $('cal-title').textContent = isEnglish
+    ? new Date(year, month, 1).toLocaleDateString(intlLocale, { year: 'numeric', month: 'long' })
+    : `${year} 年 ${month + 1} 月`;
+  $('cal-weekdays').innerHTML = WEEKDAY_LABELS.map(
+    (label) => `<span>${isEnglish ? label : label.slice(1)}</span>`,
+  ).join('');
 
   const today = dateKey(new Date());
   const maxQuota = Math.max(1, ...state.schedule.days.map((day) => day.quota));
@@ -5429,7 +5475,7 @@ function renderUpdateResult(info, { manual = false } = {}) {
     // 一行字就别套个框了，看着像还没加载完
     box.classList.add('update-plain');
     const stale = info?.stale ? '（这是上次的结果，刚才没连上 GitHub）' : '';
-    const when = info?.checkedAt ? ` · ${new Date(Number(info.checkedAt)).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}` : '';
+    const when = info?.checkedAt ? ` · ${new Date(Number(info.checkedAt)).toLocaleTimeString(intlLocale, { hour: '2-digit', minute: '2-digit' })}` : '';
     box.innerHTML = `<p class="subtle update-latest">已经是最新的 v${escapeHtml(String(info?.current ?? ''))}${escapeHtml(when)}${escapeHtml(stale)}</p>`;
     return;
   }
@@ -6122,7 +6168,7 @@ function renderPlatformCards() {
       const stats = keys
         .map((key) => `<div class="platform-stat"><b>${entry.stats[key]}</b>${key}</div>`)
         .join('');
-      const who = `${escapeHtml(entry.nickname ?? '')} · ID ${entry.account} · 同步于 ${new Date(entry.fetchedAt).toLocaleString('zh-CN')}`;
+      const who = `${escapeHtml(entry.nickname ?? '')} · ID ${entry.account} · 同步于 ${new Date(entry.fetchedAt).toLocaleString(intlLocale)}`;
       return `<div class="platform-card">
         <h4>${PLATFORM_LABELS[entry.platform] ?? entry.platform}</h4>
         <div class="who">${who}</div>
@@ -6266,18 +6312,23 @@ function renderLuoguCatalogHint() {
     return;
   }
   // 按难度档列：哪一档抓了多少道、哪一档还没抓
-  const levels = Object.entries(info.levels ?? {})
+  const levelRows = Object.entries(info.levels ?? {})
     .map(([level, row]) => ({ level: Number(level), ...row }))
-    .sort((a, b) => a.level - b.level)
-    .map(
-      (row) =>
-        `${row.label} ${row.taken ?? 0} 题${
-          row.failed ? `（${row.failed} 页没抓到）` : ''
-        }`,
-    );
-  hint.textContent =
-    `题库共 ${info.count} 道，最近一次抓于 ${new Date(info.updatedAt).toLocaleString('zh-CN')}。` +
-    (levels.length ? ` 各档：${levels.join('、')}。` : '');
+    .sort((a, b) => a.level - b.level);
+  const levelsZh = levelRows.map(
+    (row) => `${row.label} ${row.taken ?? 0} 题${row.failed ? `（${row.failed} 页没抓到）` : ''}`,
+  );
+  const levelsEn = levelRows.map(
+    (row) =>
+      `${translate(row.label)}: ${row.taken ?? 0} problems${row.failed ? ` (${row.failed} pages failed to fetch)` : ''}`,
+  );
+  const fetchedAt = new Date(info.updatedAt).toLocaleString(intlLocale);
+  hint.textContent = ui(
+    `题库共 ${info.count} 道，最近一次抓于 ${fetchedAt}。` +
+      (levelsZh.length ? ` 各档：${levelsZh.join('、')}。` : ''),
+    `Problem bank: ${info.count} problems; last fetched ${fetchedAt}.` +
+      (levelsEn.length ? ` Tiers: ${levelsEn.join('; ')}.` : ''),
+  );
 }
 
 $('luogu-catalog').addEventListener('click', async () => {
@@ -6402,10 +6453,17 @@ function renderPlanPlatformHint() {
   const cfShare = cf ? Math.max(0, 1 - at - lg) : 0;
   const pct = (value) => `${Math.round(value * 100)}%`;
   const parts = [];
+  const partsEn = [];
   if (cfShare > 0) parts.push(`Codeforces ${pct(cfShare)}`);
   if (at > 0) parts.push(`AtCoder ${pct(at)}`);
   if (lg > 0) parts.push(`洛谷 ${pct(lg)}`);
-  hint.textContent = `当前份额：${parts.join(' · ')}（按题量算；AtCoder / 洛谷的题每天最多一道）。`;
+  if (cfShare > 0) partsEn.push(`Codeforces ${pct(cfShare)}`);
+  if (at > 0) partsEn.push(`AtCoder ${pct(at)}`);
+  if (lg > 0) partsEn.push(`Luogu ${pct(lg)}`);
+  hint.textContent = ui(
+    `当前份额：${parts.join(' · ')}（按题量算；AtCoder / 洛谷的题每天最多一道）。`,
+    `Current share: ${partsEn.join(' · ')} (by problem volume; at most one AtCoder and one Luogu problem per day).`,
+  );
 }
 
 function bindPlanPlatformToggle(id, key) {
@@ -7125,7 +7183,7 @@ function renderWarmup() {
     box?.classList.add('hidden');
     return;
   }
-  const when = new Date(warmup.contest.startTime * 1000).toLocaleString('zh-CN', {
+  const when = new Date(warmup.contest.startTime * 1000).toLocaleString(intlLocale, {
     month: 'numeric',
     day: 'numeric',
     hour: '2-digit',
@@ -7153,6 +7211,25 @@ function renderWarmup() {
 function retroLine(retro) {
   if (!retro?.current) return null;
   const { current, previous, delta, oneShotDelta } = retro;
+  if (isEnglish) {
+    const parts = [
+      `Last 20 problems: average ${current.avgRating} pts, ${current.oneShot}% solved on the first try`,
+    ];
+    if (previous && delta != null) {
+      const trend =
+        delta > 0
+          ? `${delta} pts higher than the previous round`
+          : delta < 0
+            ? `${-delta} pts lower than the previous round`
+            : 'same as the previous round';
+      const smooth = oneShotDelta > 0 ? ', more first-try solves' : oneShotDelta < 0 ? ', fewer first-try solves' : '';
+      parts.push(`${trend}${smooth}`);
+    }
+    if (current.topAxes?.length) {
+      parts.push(`Mainly practiced ${current.topAxes.map((row) => `${translate(row.axis)} ${row.count}`).join(', ')}`);
+    }
+    return parts.join('; ');
+  }
   const parts = [`最近 20 题平均 ${current.avgRating} 分，一次过 ${current.oneShot}%`];
   if (previous && delta != null) {
     const trend = delta > 0 ? `比上一轮高 ${delta} 分` : delta < 0 ? `比上一轮低 ${-delta} 分` : '和上一轮持平';
